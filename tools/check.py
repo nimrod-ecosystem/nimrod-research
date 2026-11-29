@@ -26,6 +26,7 @@ import json
 import re
 import subprocess
 import sys
+import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -120,6 +121,17 @@ def push_checks(rng: str) -> list[str]:
         texts[f'message of {sha[:7]}'] = git('log', '-1', '--format=%B', sha)
     bad += check_secrets(texts)
     bad += check_sizes([ROOT / f for f in files])
+    # The packs AS PUSHED (the newest commit), not as they are on disk: a fix left uncommitted must not pass a bad push.
+    tip = git('rev-list', '-1', *rng.split()).strip()
+    if tip:
+        with tempfile.TemporaryDirectory() as tmp:
+            out = []
+            for name in git('ls-tree', '--name-only', tip, 'packs/').split():
+                if name.endswith('.json'):
+                    p = Path(tmp) / Path(name).name
+                    p.write_text(git('show', f'{tip}:{name}'), encoding='utf-8')
+                    out.append(p)
+            bad += [f'as pushed: {b}' for b in check_packs(sorted(out))]
     return bad
 
 
