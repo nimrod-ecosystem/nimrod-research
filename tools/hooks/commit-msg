@@ -1,0 +1,3 @@
+#!/bin/sh
+# The commit message too: that is where a name ended up public before.
+exec sh "$(git rev-parse --show-toplevel)/tools/hooks/run.sh" guard.py --message "$1"

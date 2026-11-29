@@ -1,0 +1,4 @@
+#!/bin/sh
+# What is about to be committed: nothing personal (tools/guard.py), and every pack passes (tools/check.py).
+sh "$(git rev-parse --show-toplevel)/tools/hooks/run.sh" guard.py --staged || exit 1
+exec sh "$(git rev-parse --show-toplevel)/tools/hooks/run.sh" check.py

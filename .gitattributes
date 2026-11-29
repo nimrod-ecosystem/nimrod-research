@@ -1,0 +1,8 @@
+* text=auto
+*.py text eol=lf
+*.sh text eol=lf
+*.json text eol=lf
+# git hooks are shell scripts with no extension: LF, or the shebang breaks.
+tools/hooks/* text eol=lf
+tools/hooks/README.md text
+*.md text
