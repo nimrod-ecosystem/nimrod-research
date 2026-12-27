@@ -203,6 +203,11 @@
      "url": "https://greenwichmeantime.com/time-zone/russia/time-zones/",
      "title": "Time Zones of Russia",
      "publisher": "Greenwich Mean Time (GMT.co.uk)"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Time_in_Russia",
+     "title": "Time in Russia",
+     "publisher": "Wikipedia"
     }
    ],
    "status": "verified",
@@ -228,7 +233,12 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "2010",
+    "to": "2014",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Time_in_Russia"
+   }
   },
   {
    "kind": "fact",
@@ -413,7 +423,12 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "-25000000",
+    "precision": "year",
+    "about": true,
+    "source": "https://whc.unesco.org/en/list/754/"
+   }
   },
   {
    "kind": "fact",
@@ -541,6 +556,11 @@
      "url": "https://www.britannica.com/place/oceanic-pole-of-inaccessibility",
      "title": "Oceanic pole of inaccessibility",
      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility",
+     "title": "Pole of inaccessibility",
+     "publisher": "Wikipedia"
     }
    ],
    "status": "verified",
@@ -566,7 +586,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1992",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Pole_of_inaccessibility"
+   }
   },
   {
    "kind": "fact",
@@ -578,6 +602,11 @@
      "url": "https://www.britannica.com/place/oceanic-pole-of-inaccessibility",
      "title": "Oceanic pole of inaccessibility",
      "publisher": "Encyclopaedia Britannica"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Bloop",
+     "title": "Bloop",
+     "publisher": "Wikipedia"
     }
    ],
    "status": "verified",
@@ -603,7 +632,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1997",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Bloop"
+   }
   },
   {
    "kind": "fact",

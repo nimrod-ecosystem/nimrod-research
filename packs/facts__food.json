@@ -230,7 +230,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1893",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Nix_v._Hedden"
+   }
   },
   {
    "kind": "fact",
@@ -267,7 +271,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1830",
+    "precision": "decade",
+    "source": "https://www.tastingtable.com/1497845/ketchup-origin-medicine/"
+   }
   },
   {
    "kind": "fact",
@@ -309,7 +317,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1812",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/James_Mease"
+   }
   },
   {
    "kind": "fact",
@@ -385,7 +397,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1545",
+    "precision": "year",
+    "source": "https://exhibits.library.cornell.edu/chocolate-food-of-the-gods/feature/when-money-grew-on-trees"
+   }
   },
   {
    "kind": "fact",
@@ -990,7 +1006,7 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "1500",
+    "from": "1501",
     "precision": "century"
    }
   },
@@ -1079,6 +1095,11 @@
      "url": "https://www.gov.uk/hmrc-internal-manuals/vat-food/vfood6260",
      "title": "VFOOD6260 - Excepted items: Confectionery: The borderline between cakes and biscuits",
      "publisher": "HM Revenue and Customs, GOV.UK"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Jaffa_Cakes",
+     "title": "Jaffa Cakes",
+     "publisher": "Wikipedia"
     }
    ],
    "status": "verified",
@@ -1103,7 +1124,11 @@
    },
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
-   "no_date": "not yet dated"
+   "when": {
+    "from": "1991",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Jaffa_Cakes"
+   }
   },
   {
    "kind": "fact",
