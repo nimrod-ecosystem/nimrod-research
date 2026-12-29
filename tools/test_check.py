@@ -61,6 +61,21 @@ class Schema(unittest.TestCase):
         self.assertTrue(C.check_packs([p]))
 
 
+class Place(unittest.TestCase):
+    PLACE = {'name': 'Pompeii', 'lat': 40.75, 'lon': 14.49, 'known': 'archaeology', 'source': 'https://example.org/p'}
+
+    def problems(self, place):
+        p = Path(tempfile.mkdtemp()) / 'facts__t.json'
+        p.write_text(json.dumps({'schema': 'nimrod.research.v1', 'items': [fact(place=place)]}), encoding='utf-8')
+        return C.check_packs([p])
+
+    def test_a_place_needs_its_page_and_must_be_on_the_earth(self):
+        self.assertEqual(self.problems(self.PLACE), [])
+        self.assertTrue(self.problems({k: v for k, v in self.PLACE.items() if k != 'source'}))
+        self.assertTrue(self.problems({**self.PLACE, 'lat': 140.75}))
+        self.assertTrue(self.problems({**self.PLACE, 'known': 'a guess'}))
+
+
 class Seed(unittest.TestCase):
     def test_a_fact_is_ours_and_a_quote_is_the_speakers(self):
         f = SEED.dressed({'kind': 'fact', 'sources': []})

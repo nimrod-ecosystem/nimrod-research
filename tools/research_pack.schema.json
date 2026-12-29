@@ -59,6 +59,16 @@
         }
       }
     },
+    "known": {
+      "enum": [
+        "archaeology",
+        "estimate",
+        "tradition",
+        "text",
+        "record"
+      ],
+      "description": "(row 2.714) How a date or a place is known: dug up, scholars' estimate, tradition, named in the text itself, or on record: its source simply says where or when."
+    },
     "item": {
       "type": "object",
       "required": [
@@ -252,6 +262,46 @@
             "note": {
               "type": "string",
               "maxLength": 200
+            }
+          }
+        },
+        "place": {
+          "type": "object",
+          "required": [
+            "name",
+            "lat",
+            "lon",
+            "known",
+            "source"
+          ],
+          "description": "(row 2.714) Where it happened, for a map.",
+          "properties": {
+            "name": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 120
+            },
+            "lat": {
+              "type": "number",
+              "minimum": -90,
+              "maximum": 90
+            },
+            "lon": {
+              "type": "number",
+              "minimum": -180,
+              "maximum": 180
+            },
+            "note": {
+              "type": "string",
+              "maxLength": 200
+            },
+            "known": {
+              "$ref": "#/$defs/known"
+            },
+            "source": {
+              "type": "string",
+              "pattern": "^https?://",
+              "description": "The page that gives this place."
             }
           }
         },

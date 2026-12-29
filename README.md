@@ -22,6 +22,7 @@ Each item carries:
 - `licence` and `credit`: its licence, and the credit line to show wherever the item is shown;
 - `written`: who wrote it and when;
 - `when`: the thing's own date, or `no_date`: `timeless`, or `not yet dated`;
+- `place`, when it has one: a name, `lat` and `lon`, how it is known, and the page that gives it;
 - `status`: `verified` means a second pass checked it against its source.
 
 ## Licence
