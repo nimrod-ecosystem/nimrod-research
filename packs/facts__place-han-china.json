@@ -1,0 +1,518 @@
+{
+ "schema": "nimrod.research.v1",
+ "kind": "facts",
+ "name": "Han China",
+ "generated": "2026-12-28",
+ "items": [
+  {
+   "kind": "fact",
+   "text": "Farmers in Han China had an iron seed drill with three legs, pulled by oxen. It planted seeds in straight rows, so nobody had to scatter them by hand. It was in use by the 100s BC.",
+   "topic": "inventions",
+   "note": "The source says \"by the 2nd century BCE\", so it may be older.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "farming",
+    "iron",
+    "tools",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__001",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0200",
+    "to": "-0101",
+    "precision": "century",
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "The wheelbarrow first turns up in Chinese writing in the 100 years before AD 1. Later tomb paintings show people hauling goods with one.",
+   "topic": "inventions",
+   "note": "This is the date of the earliest written evidence. The invention could be older.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "transport",
+    "tools",
+    "wood",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__002",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0100",
+    "to": "-0001",
+    "precision": "century",
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "The oldest known piece of paper is part of a map. It was found in a tomb at Fangmatan in China and was made between 179 and 141 BC.",
+   "topic": "inventions",
+   "note": "Paper this old was coarse. It was mostly used for wrapping things.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "paper",
+    "maps",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__003",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0179",
+    "to": "-0141",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "In the year 105, a Chinese court official named Cai Lun announced a better way to make paper. He used tree bark, hemp waste, old rags, and fishing nets.",
+   "topic": "inventions",
+   "note": "Paper already existed. His was a better process, and it took the place of bamboo and wooden strips.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Cai_Lun",
+     "title": "Cai Lun",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "paper",
+    "writing",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__004",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "0105",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Cai_Lun"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Salt workers in Han China drilled wells hundreds of feet deep to reach salty water. Tomb pictures show tall towers lifting it up, and the salt was boiled out over furnaces.",
+   "topic": "inventions",
+   "note": "The dates are those of the Han dynasty. The pictures are on tomb bricks from Sichuan.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "salt",
+    "mining",
+    "bamboo",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__005",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0202",
+    "to": "0220",
+    "precision": "year",
+    "about": true,
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "By 40 BC, a Chinese word list mentions a hammer driven by water power. It pounded grain, a job people used to do with their feet.",
+   "topic": "inventions",
+   "note": "The word list is a dictionary called the Jijiupian. People worked the older hammer by stepping on it.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "water power",
+    "farming",
+    "machines",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__006",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0040",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "In 117 BC, the Han government took over the iron business. Only the state was allowed to run it.",
+   "topic": "history",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
+     "title": "Science and technology of the Han dynasty",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "iron",
+    "trade",
+    "government",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__007",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0117",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "In 81 BC, scholars and officials argued at the Chinese court about whether the government should control salt and iron. The debate was written down, and people still read it.",
+   "topic": "history",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Discourses_on_Salt_and_Iron",
+     "title": "Discourses on Salt and Iron",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "salt",
+    "iron",
+    "government",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__008",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0081",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Discourses_on_Salt_and_Iron"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Zhang Qian left the Han court in 138 BC to find allies in the west. He was captured on the way and held for years, but he got home in 125 BC with news of lands China knew little about.",
+   "topic": "history",
+   "note": "What he reported helped open the trade routes now called the Silk Road.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Zhang_Qian",
+     "title": "Zhang Qian",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "explorers",
+    "Silk Road",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__009",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0138",
+    "to": "-0125",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Zhang_Qian"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Work on the walls of Chang'an, the Han capital, was finished in 191 BC. Well over 100,000 people were called up to build them, for 30 days at a time.",
+   "topic": "history",
+   "note": "The source gives 146,000 to 290,000 workers, and 20,000 convicts who worked all the time.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Chang'an",
+     "title": "Chang'an",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "cities",
+    "building",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__010",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0191",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Chang'an"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "China got a new calendar in 104 BC. The historian Sima Qian helped make it. It is the oldest Chinese calendar whose full math has survived.",
+   "topic": "science",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Sima_Qian",
+     "title": "Sima Qian",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "calendars",
+    "math",
+    "astronomy",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__011",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0104",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Sima_Qian"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "In 112 BC, the Han government set up an office for music. It collected folk songs and ballads, and poems in that style are still called by its name, yuefu.",
+   "topic": "art",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Yuefu",
+     "title": "Yuefu",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "music",
+    "poetry",
+    "han china"
+   ],
+   "difficulty": "medium",
+   "id": "facts__place-han-china__012",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0112",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Yuefu"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "A silk banner painted with dragons, heaven, and earth lay over the coffin of a Chinese noblewoman, Xin Zhui, for about 2,100 years. Her tomb at Mawangdui was dug up in the 1970s.",
+   "topic": "art",
+   "note": "168 BC is the date of the tomb beside hers. Hers is from about the same time.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Mawangdui",
+     "title": "Mawangdui",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "silk",
+    "painting",
+    "archaeology",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__013",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0168",
+    "precision": "decade",
+    "about": true,
+    "source": "https://en.wikipedia.org/wiki/Mawangdui"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "A bronze horse made in China in the 100s gallops with one hoof on a flying bird. It was found in a tomb in Gansu in 1969.",
+   "topic": "art",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Flying_Horse_of_Gansu",
+     "title": "Flying Horse of Gansu",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "bronze",
+    "horses",
+    "sculpture",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__014",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "0101",
+    "to": "0200",
+    "precision": "century",
+    "about": true,
+    "source": "https://en.wikipedia.org/wiki/Flying_Horse_of_Gansu"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "A woman, Ban Zhao, finished one of the great histories of China. Her brother Ban Gu died in the year 92 before it was done, and the book was complete by 111.",
+   "topic": "history",
+   "note": "Their father started the work that became the Book of Han.",
+   "sources": [
+    {
+     "url": "https://en.wikipedia.org/wiki/Book_of_Han",
+     "title": "Book of Han",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "writers",
+    "women",
+    "books",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "id": "facts__place-han-china__015",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "0092",
+    "to": "0111",
+    "precision": "year",
+    "source": "https://en.wikipedia.org/wiki/Book_of_Han"
+   }
+  }
+ ]
+}
