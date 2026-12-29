@@ -665,6 +665,13 @@
    "when": {
     "from": "1946-06-07",
     "precision": "day"
+   },
+   "place": {
+    "name": "Alexandra Palace, London",
+    "lat": 51.5942,
+    "lon": -0.1308,
+    "known": "record",
+    "source": "https://www.bbc.com/historyofthebbc/anniversaries/september/closedown-of-television/"
    }
   },
   {
@@ -750,6 +757,13 @@
    "when": {
     "from": "1939-09-01",
     "precision": "day"
+   },
+   "place": {
+    "name": "Cannes, France",
+    "lat": 43.5513,
+    "lon": 7.0128,
+    "known": "record",
+    "source": "https://www.festival-cannes.com/en/the-festival/the-history-of-the-festival/"
    }
   },
   {
@@ -789,6 +803,13 @@
    "when": {
     "from": "1956",
     "precision": "year"
+   },
+   "place": {
+    "name": "Chicago, Illinois",
+    "lat": 41.8819,
+    "lon": -87.6278,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Zenith_Electronics"
    }
   },
   {
@@ -828,6 +849,13 @@
    "when": {
     "from": "1929",
     "precision": "year"
+   },
+   "place": {
+    "name": "London, England",
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "known": "record",
+    "source": "https://www.bbc.com/historyofthebbc/research/story-of-bbc-television/baird-and-the-bbc"
    }
   },
   {
@@ -867,6 +895,13 @@
    "when": {
     "from": "1936-11-02",
     "precision": "day"
+   },
+   "place": {
+    "name": "Alexandra Palace, London",
+    "lat": 51.5942,
+    "lon": -0.1308,
+    "known": "record",
+    "source": "https://www.bbc.com/historyofthebbc/research/story-of-bbc-television/the-contest"
    }
   },
   {
@@ -906,6 +941,13 @@
    "when": {
     "from": "2009-11-27",
     "precision": "day"
+   },
+   "place": {
+    "name": "Bergen, Norway",
+    "lat": 60.3894,
+    "lon": 5.33,
+    "known": "record",
+    "source": "https://nrkbeta.no/2009/12/18/bergensbanen-eng/"
    }
   },
   {
@@ -986,6 +1028,13 @@
    "when": {
     "from": "2008",
     "precision": "year"
+   },
+   "place": {
+    "name": "Buenos Aires, Argentina",
+    "lat": -34.6039,
+    "lon": -58.3814,
+    "known": "record",
+    "source": "https://silentfilm.org/metropolis/"
    }
   },
   {
@@ -1025,6 +1074,13 @@
    "when": {
     "from": "1926-05-02",
     "precision": "day"
+   },
+   "place": {
+    "name": "Berlin, Germany",
+    "lat": 52.52,
+    "lon": 13.405,
+    "known": "record",
+    "source": "https://silentfilm.org/the-adventures-of-prince-achmed/"
    }
   },
   {
@@ -1142,6 +1198,13 @@
    "when": {
     "from": "1987-10-01",
     "precision": "day"
+   },
+   "place": {
+    "name": "Reykjavík, Iceland",
+    "lat": 64.1458,
+    "lon": -21.9425,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/RÚV_(TV_channel)"
    }
   },
   {
@@ -1220,6 +1283,13 @@
    "when": {
     "from": "1966",
     "precision": "year"
+   },
+   "place": {
+    "name": "San Francisco, California",
+    "lat": 37.7775,
+    "lon": -122.4164,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Incubus_(1966_film)"
    }
   },
   {
@@ -1298,6 +1368,13 @@
    "when": {
     "from": "1978",
     "precision": "year"
+   },
+   "place": {
+    "name": "Dawson City, Yukon",
+    "lat": 64.06,
+    "lon": -139.4319,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Dawson_Film_Find"
    }
   },
   {
@@ -1376,6 +1453,13 @@
    "when": {
     "from": "1939-02-23",
     "precision": "day"
+   },
+   "place": {
+    "name": "Los Angeles, California",
+    "lat": 34.05,
+    "lon": -118.25,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/11th_Academy_Awards"
    }
   },
   {
@@ -1451,6 +1535,13 @@
    "when": {
     "from": "1929-05-16",
     "precision": "day"
+   },
+   "place": {
+    "name": "Hollywood Roosevelt Hotel, Los Angeles",
+    "lat": 34.1011,
+    "lon": -118.3417,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/1st_Academy_Awards"
    }
   },
   {
@@ -1490,6 +1581,13 @@
    "when": {
     "from": "1928-08-10",
     "precision": "day"
+   },
+   "place": {
+    "name": "London, England",
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "known": "record",
+    "source": "https://bairdtelevision.com/how-stereoscopic-television-is-shown-1928.html"
    }
   },
   {
@@ -1529,6 +1627,13 @@
    "when": {
     "from": "1964-04-20",
     "precision": "day"
+   },
+   "place": {
+    "name": "London, England",
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "known": "record",
+    "source": "https://blog.scienceandmediamuseum.org.uk/chronology-british-television/"
    }
   },
   {
@@ -1568,6 +1673,13 @@
    "when": {
     "from": "1972",
     "precision": "year"
+   },
+   "place": {
+    "name": "Boston, Massachusetts",
+    "lat": 42.3603,
+    "lon": -71.0578,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/The_French_Chef"
    }
   },
   {
@@ -1607,6 +1719,13 @@
    "when": {
     "from": "1913",
     "precision": "year"
+   },
+   "place": {
+    "name": "Chicago, Illinois",
+    "lat": 41.8819,
+    "lon": -87.6278,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Selig_Polyscope_Company"
    }
   },
   {
@@ -1646,6 +1765,13 @@
    "when": {
     "from": "1906",
     "precision": "year"
+   },
+   "place": {
+    "name": "Melbourne, Australia",
+    "lat": -37.8142,
+    "lon": 144.9631,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/The_Story_of_the_Kelly_Gang"
    }
   },
   {
@@ -1724,6 +1850,13 @@
    "when": {
     "from": "1929",
     "precision": "year"
+   },
+   "place": {
+    "name": "Berlin, Germany",
+    "lat": 52.52,
+    "lon": 13.405,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Woman_in_the_Moon"
    }
   },
   {
@@ -1842,6 +1975,13 @@
    "when": {
     "from": "1963",
     "precision": "year"
+   },
+   "place": {
+    "name": "Hamburg, Germany",
+    "lat": 53.55,
+    "lon": 10,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Dinner_for_One"
    }
   },
   {
@@ -1881,6 +2021,13 @@
    "when": {
     "from": "1963-12-07",
     "precision": "day"
+   },
+   "place": {
+    "name": "Philadelphia, Pennsylvania",
+    "lat": 39.901,
+    "lon": -75.172,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/1963_Army–Navy_Game"
    }
   },
   {
@@ -1920,6 +2067,13 @@
    "when": {
     "from": "1976-01-05",
     "precision": "day"
+   },
+   "place": {
+    "name": "Johannesburg, South Africa",
+    "lat": -26.2044,
+    "lon": 28.0456,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Television_in_South_Africa"
    }
   },
   {
@@ -2039,6 +2193,13 @@
    "when": {
     "from": "1973",
     "precision": "year"
+   },
+   "place": {
+    "name": "Los Angeles, California",
+    "lat": 34.05,
+    "lon": -118.25,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Limelight_(1952_film)"
    }
   }
  ]

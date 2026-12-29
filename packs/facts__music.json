@@ -927,6 +927,13 @@
    "when": {
     "from": "1954",
     "precision": "year"
+   },
+   "place": {
+    "name": "Luray Caverns, Virginia",
+    "lat": 38.6643,
+    "lon": -78.4838,
+    "known": "record",
+    "source": "https://luraycaverns.com/the-great-stalacpipe-organ/"
    }
   },
   {
@@ -966,6 +973,13 @@
    "when": {
     "from": "1945",
     "precision": "year"
+   },
+   "place": {
+    "name": "Spaso House, Moscow",
+    "lat": 55.7506,
+    "lon": 37.5881,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/The_Thing_(listening_device)"
    }
   },
   {
@@ -1127,6 +1141,13 @@
     "from": "1850",
     "precision": "year",
     "about": true
+   },
+   "place": {
+    "name": "Paris, France",
+    "lat": 48.8897,
+    "lon": 2.3939,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Octobass"
    }
   },
   {
@@ -1238,6 +1259,13 @@
    "when": {
     "from": "1939",
     "precision": "year"
+   },
+   "place": {
+    "name": "Johannesburg, South Africa",
+    "lat": -26.2044,
+    "lon": 28.0456,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/The_Lion_Sleeps_Tonight"
    }
   },
   {
@@ -1277,6 +1305,13 @@
    "when": {
     "from": "1772",
     "precision": "year"
+   },
+   "place": {
+    "name": "Eszterháza, Hungary",
+    "lat": 47.6206,
+    "lon": 16.8717,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Symphony_No._45_(Haydn)"
    }
   },
   {
@@ -1316,6 +1351,13 @@
    "when": {
     "from": "1703",
     "precision": "year"
+   },
+   "place": {
+    "name": "Lübeck, Germany",
+    "lat": 53.8697,
+    "lon": 10.6864,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Dieterich_Buxtehude"
    }
   },
   {
@@ -1355,6 +1397,13 @@
    "when": {
     "from": "1941-01-15",
     "precision": "day"
+   },
+   "place": {
+    "name": "Zgorzelec, Poland (then a prison camp)",
+    "lat": 51.15,
+    "lon": 15.0083,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Quartet_for_the_End_of_Time"
    }
   },
   {
@@ -1553,6 +1602,13 @@
    "when": {
     "from": "1999-12-31",
     "precision": "day"
+   },
+   "place": {
+    "name": "Trinity Buoy Wharf, London",
+    "lat": 51.5077,
+    "lon": 0.0083,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Longplayer"
    }
   },
   {
@@ -1592,6 +1648,13 @@
    "when": {
     "from": "1942-08-09",
     "precision": "day"
+   },
+   "place": {
+    "name": "Saint Petersburg (Leningrad), Russia",
+    "lat": 59.9375,
+    "lon": 30.3086,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Leningrad_premi%C3%A8re_of_Shostakovich%27s_Symphony_No._7"
    }
   },
   {
@@ -1670,6 +1733,13 @@
    "when": {
     "from": "1906",
     "precision": "year"
+   },
+   "place": {
+    "name": "New York City",
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Telharmonium"
    }
   },
   {
@@ -1789,6 +1859,13 @@
    "when": {
     "from": "1963-09-09",
     "precision": "day"
+   },
+   "place": {
+    "name": "New York City",
+    "lat": 40.7128,
+    "lon": -74.0061,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Vexations"
    }
   },
   {
@@ -1867,6 +1944,13 @@
    "when": {
     "from": "2005-04-15",
     "precision": "day"
+   },
+   "place": {
+    "name": "Zadar, Croatia",
+    "lat": 44.1172,
+    "lon": 15.22,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Sea_organ"
    }
   },
   {
@@ -2024,6 +2108,13 @@
    "when": {
     "from": "2004-12-09",
     "precision": "day"
+   },
+   "place": {
+    "name": "Berlin, Germany",
+    "lat": 52.51,
+    "lon": 13.37,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Klaviermusik_mit_Orchester"
    }
   },
   {
@@ -2063,6 +2154,13 @@
    "when": {
     "from": "1936",
     "precision": "year"
+   },
+   "place": {
+    "name": "Beltsville, Maryland",
+    "lat": 39.0375,
+    "lon": -76.9178,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/WWV_(radio_station)"
    }
   },
   {
@@ -2180,6 +2278,13 @@
    "when": {
     "from": "1860-04-09",
     "precision": "day"
+   },
+   "place": {
+    "name": "Paris, France",
+    "lat": 48.8567,
+    "lon": 2.3522,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Édouard-Léon_Scott_de_Martinville"
    }
   },
   {
@@ -2258,6 +2363,13 @@
    "when": {
     "from": "2009",
     "precision": "year"
+   },
+   "place": {
+    "name": "St. Anne, Illinois",
+    "lat": 41.0231,
+    "lon": -87.7181,
+    "known": "record",
+    "source": "https://www.ualrpublicradio.org/local-regional-news/2018-05-04/after-lost-scores-are-found-in-abandoned-house-musicians-give-life-to-florence-prices-music"
    }
   },
   {
@@ -2297,6 +2409,13 @@
    "when": {
     "from": "1899",
     "precision": "year"
+   },
+   "place": {
+    "name": "London, England",
+    "lat": 51.5072,
+    "lon": -0.1275,
+    "known": "record",
+    "source": "https://en.wikipedia.org/wiki/Stroh_violin"
    }
   },
   {
