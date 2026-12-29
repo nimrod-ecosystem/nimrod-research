@@ -718,9 +718,14 @@
      "url": "https://www.cambridge.org/core/product/50DDD53B5889E6FF4C88FD75F0271C33/core-reader",
      "title": "The earliest evidence of pattern looms: Han Dynasty tomb models from Chengdu, China",
      "publisher": "Antiquity, Cambridge University Press"
+    },
+    {
+     "url": "https://www.smithsonianmag.com/smart-news/model-looms-are-missing-link-chinas-textile-history-180962990/",
+     "title": "Model Looms Are Missing Link in China's Textile History",
+     "publisher": "Smithsonian Magazine"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "weaving",
@@ -736,7 +741,7 @@
     "simple looms"
    ],
    "led_to": [
-    "patterned silk",
+    "patterned silk traded along the Silk Road",
     "later pattern looms"
    ],
    "links_from": "source for what it led to, inference for what it needed",
@@ -753,21 +758,33 @@
     "precision": "decade",
     "about": true,
     "source": "https://www.cambridge.org/core/product/50DDD53B5889E6FF4C88FD75F0271C33/core-reader"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.smithsonianmag.com/smart-news/model-looms-are-missing-link-chinas-textile-history-180962990/",
+    "problem": "Patterned silk came before these looms. The paper dates some to the Warring States period, so these looms did not lead to it.",
+    "fix": "Changed that link to the silk traded along the Silk Road, which the paper does tie to looms like these."
    }
   },
   {
    "kind": "fact",
-   "text": "Early in the Han dynasty, China put 49 officials in charge of casting iron. About 30 ironworks from Han times have been found, and one had eight blast furnaces.",
+   "text": "By AD 2, China had 48 government offices in charge of making iron. About 30 ironworks from Han times have been dug up, and one had eight blast furnaces.",
    "topic": "inventions",
-   "note": "The count of sites is from a paper published in 2013, so more may have been found since.",
+   "note": "The government took over the making and selling of iron in 117 BC. Counts of the offices differ by one or two. The count of ironworks is from papers published in 2013 and earlier, so more may have been found since.",
    "sources": [
     {
      "url": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf",
      "title": "Casting iron in ancient China",
      "publisher": "Han Rubin and Chen Jianli, Peking University"
+    },
+    {
+     "url": "https://donwagner.dk/EncIt/EncIt.html",
+     "title": "Ferrous metallurgy in Han China",
+     "publisher": "Donald B. Wagner"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "iron",
@@ -794,11 +811,16 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "-0202",
-    "to": "0220",
+    "from": "0002",
     "precision": "year",
-    "about": true,
-    "source": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf"
+    "source": "https://donwagner.dk/EncIt/EncIt.html"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://donwagner.dk/EncIt/EncIt.html",
+    "problem": "The paper puts 49 iron officials at the start of the Han. Donald Wagner's history says the government took over iron in 117 BC, and counts 48 iron offices in AD 2.",
+    "fix": "Used Wagner's count and year, and put the other count in the note."
    }
   },
   {
@@ -813,7 +835,7 @@
      "publisher": "Han Rubin and Chen Jianli, Peking University"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "iron",
@@ -843,6 +865,13 @@
     "precision": "year",
     "about": true,
     "source": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -855,9 +884,14 @@
      "url": "https://discovery.ucl.ac.uk/id/eprint/1537421/1/Zhuang_Main%20document%20with%20full%20author%20details.pdf",
      "title": "The cradle for the Heaven-Human Induction idealism",
      "publisher": "University College London"
+    },
+    {
+     "url": "https://donwagner.dk/EncIt/EncIt.html",
+     "title": "Ferrous metallurgy in Han China",
+     "publisher": "Donald B. Wagner"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "farming",
@@ -872,7 +906,7 @@
     "help with the cost"
    ],
    "led_to": [
-    "farming more land"
+    "plowing with oxen in more places"
    ],
    "links_from": "source",
    "id": "facts__place-han-china__019",
@@ -888,6 +922,13 @@
     "precision": "century",
     "about": true,
     "source": "https://discovery.ucl.ac.uk/id/eprint/1537421/1/Zhuang_Main%20document%20with%20full%20author%20details.pdf"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://donwagner.dk/EncIt/EncIt.html",
+    "problem": "The source ties plowing with animals to more farmland in Korea, not in China. For China it says such plowing spread quickly once the government helped.",
+    "fix": "Changed what it led to."
    }
   },
   {
@@ -905,9 +946,14 @@
      "url": "https://en.wikipedia.org/wiki/Du_Shi",
      "title": "Du Shi",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://zxmuseum.org/exhibit/6",
+     "title": "Treasures of Ancient China: The National Museum and Imperial Beijing",
+     "publisher": "ZX Museum"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "iron",
@@ -937,6 +983,13 @@
     "precision": "year",
     "about": true,
     "source": "https://www.stdaily.com/web/English/2026-11/17/content_611619.html"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://zxmuseum.org/exhibit/6",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -949,9 +1002,14 @@
      "url": "https://www.ebsco.com/research-starters/history/early-chinese-agricultural-technology",
      "title": "Early Chinese Agricultural Technology",
      "publisher": "EBSCO"
+    },
+    {
+     "url": "https://www.clausiuspress.com/assets/default/article/2023/07/11/article_1689067263.pdf",
+     "title": "Research on the Implementation and Disappearance of the Field Substitution Method",
+     "publisher": "Journal of Sociology and Ethnology, Clausius Scientific Press"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "farming",
@@ -981,6 +1039,13 @@
     "precision": "year",
     "about": true,
     "source": "https://www.ebsco.com/research-starters/history/early-chinese-agricultural-technology"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.clausiuspress.com/assets/default/article/2023/07/11/article_1689067263.pdf",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -993,9 +1058,19 @@
      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/",
      "title": "Nine Chapters on the Mathematical Art",
      "publisher": "MacTutor, University of St Andrews"
+    },
+    {
+     "url": "https://math.ucr.edu/~res/math153-2019/nine-chapters.pdf",
+     "title": "The Nine Chapters on the History of Chinese Mathematics",
+     "publisher": "Rik Brandenburg, hosted by University of California, Riverside"
+    },
+    {
+     "url": "https://public.csusm.edu/aitken_html/m330/china/ninechapters.pdf",
+     "title": "A Chinese Classic: The Nine Chapters",
+     "publisher": "Wayne Aitken, California State University San Marcos"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "math",
@@ -1004,12 +1079,12 @@
    ],
    "difficulty": "medium",
    "needs": [
-    "counting with place value"
+    "counting rods laid out in rows and columns"
    ],
    "led_to": [
-    "the way such problems are solved now, found again later in Europe"
+    "math teaching in China and nearby countries for centuries"
    ],
-   "links_from": "inference",
+   "links_from": "source",
    "id": "facts__place-han-china__022",
    "written": {
     "by": "Claude Code",
@@ -1023,6 +1098,13 @@
     "precision": "year",
     "about": true,
     "source": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://public.csusm.edu/aitken_html/m330/china/ninechapters.pdf",
+    "problem": "No source shows that Europe's method came from this book. MacTutor says historians have no convincing answer about that. Place value was not in the source either.",
+    "fix": "Dropped the link to Europe, and used what MacTutor does say, that it became a textbook in China and nearby countries. The need is now counting rods."
    }
   },
   {
@@ -1035,9 +1117,19 @@
      "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/",
      "title": "Nine Chapters on the Mathematical Art",
      "publisher": "MacTutor, University of St Andrews"
+    },
+    {
+     "url": "https://math.ucr.edu/~res/math153-2019/nine-chapters.pdf",
+     "title": "The Nine Chapters on the History of Chinese Mathematics",
+     "publisher": "Rik Brandenburg, hosted by University of California, Riverside"
+    },
+    {
+     "url": "https://public.csusm.edu/aitken_html/m330/china/ninechapters.pdf",
+     "title": "A Chinese Classic: The Nine Chapters",
+     "publisher": "Wayne Aitken, California State University San Marcos"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "math",
@@ -1046,12 +1138,11 @@
    ],
    "difficulty": "medium",
    "needs": [
-    "counting with place value"
+    "counting rods",
+    "problems with several unknown numbers"
    ],
-   "led_to": [
-    "solving problems with many unknowns"
-   ],
-   "links_from": "inference for what it needed, source for what it led to",
+   "led_to": [],
+   "links_from": "source",
    "id": "facts__place-han-china__023",
    "written": {
     "by": "Claude Code",
@@ -1065,21 +1156,33 @@
     "precision": "year",
     "about": true,
     "source": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://public.csusm.edu/aitken_html/m330/china/ninechapters.pdf",
+    "problem": "The link ran backward. In the book, negative numbers turn up while solving problems with several unknowns, so those problems came first.",
+    "fix": "Moved the problems to what it needed, and left what it led to empty."
    }
   },
   {
    "kind": "fact",
    "text": "In 118 BC, Emperor Wu brought in a new bronze coin called the wuzhu. Coins of that kind were made for more than 700 years.",
    "topic": "history",
-   "note": "The name means five zhu, which was its weight.",
+   "note": "The name means five zhu, which was its weight. A ruler named Wang Mang brought in other coins for a while in the early first century.",
    "sources": [
     {
      "url": "https://www.pcgs.com/News/Wu-Zhu-One-Of-The-Longest-Lived-Coin-Types",
      "title": "Wu Zhu: One of the Longest Lived Coin Types",
      "publisher": "PCGS"
+    },
+    {
+     "url": "https://primaltrek.com/chinesecoins.html",
+     "title": "Chinese Coins",
+     "publisher": "Primaltrek"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "money",
@@ -1092,7 +1195,7 @@
     "bronze casting"
    ],
    "led_to": [
-    "one kind of money people trusted"
+    "one main coin in place of many kinds"
    ],
    "links_from": "inference for what it needed, source for what it led to",
    "id": "facts__place-han-china__024",
@@ -1106,6 +1209,13 @@
     "from": "-0118",
     "precision": "year",
     "source": "https://www.pcgs.com/News/Wu-Zhu-One-Of-The-Longest-Lived-Coin-Types"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://primaltrek.com/chinesecoins.html",
+    "problem": "The source does not say people trusted the coin. It says the coin caught on fast and pushed other coins out of use.",
+    "fix": "Reworded that link. Added the break under Wang Mang to the note."
    }
   },
   {
@@ -1118,9 +1228,14 @@
      "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/11-39-4/annot-08/",
      "title": "Lacquer Cups of the Western Han Dynasty (Noin Ula, Mongolia): An Analysis of Inscriptions",
      "publisher": "Institute of Archaeology and Ethnography, Novosibirsk"
+    },
+    {
+     "url": "https://artsandculture.google.com/asset/chinese-han-lacquer-cup/1AGl-6dn8sVOvg?hl=en",
+     "title": "Chinese Han lacquer cup",
+     "publisher": "British Museum, on Google Arts & Culture"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "lacquer",
@@ -1150,6 +1265,13 @@
     "precision": "year",
     "about": true,
     "source": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/11-39-4/annot-08/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://artsandculture.google.com/asset/chinese-han-lacquer-cup/1AGl-6dn8sVOvg?hl=en",
+    "problem": "",
+    "fix": ""
    }
   }
  ]

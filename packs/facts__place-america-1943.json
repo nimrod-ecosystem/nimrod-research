@@ -689,9 +689,14 @@
      "url": "https://www.cambridge.org/core/product/624C7C8F548C6A1F583A395A7C2BAEC0/core-reader",
      "title": "The World War II US Rubber Famine",
      "publisher": "Business History Review, Cambridge University Press"
+    },
+    {
+     "url": "https://www.wvencyclopedia.org/entries/644",
+     "title": "Synthetic Rubber",
+     "publisher": "e-WV: The West Virginia Encyclopedia"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "rubber",
@@ -720,6 +725,13 @@
     "from": "1943",
     "precision": "year",
     "source": "https://www.cambridge.org/core/product/624C7C8F548C6A1F583A395A7C2BAEC0/core-reader"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.wvencyclopedia.org/entries/644",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -732,9 +744,14 @@
      "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/",
      "title": "Penicillin: Opening the Era of Antibiotics",
      "publisher": "USDA Agricultural Research Service"
+    },
+    {
+     "url": "https://globalcapitalism.history.ox.ac.uk/files/case18penicillinv2pdf",
+     "title": "Case Study 18: Penicillin and the Antibiotic Revolution",
+     "publisher": "University of Oxford, Global History of Capitalism"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "medicine",
@@ -765,6 +782,13 @@
     "precision": "year",
     "about": true,
     "source": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://globalcapitalism.history.ox.ac.uk/files/case18penicillinv2pdf",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -776,9 +800,14 @@
      "url": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/",
      "title": "Penicillin: Opening the Era of Antibiotics",
      "publisher": "USDA Agricultural Research Service"
+    },
+    {
+     "url": "https://globalcapitalism.history.ox.ac.uk/files/case18penicillinv2pdf",
+     "title": "Case Study 18: Penicillin and the Antibiotic Revolution",
+     "publisher": "University of Oxford, Global History of Capitalism"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "medicine",
@@ -788,12 +817,12 @@
    "difficulty": "easy",
    "needs": [
     "deep vats",
-    "many factories making it"
+    "drug companies making more of it"
    ],
    "led_to": [
-    "penicillin for everyone, not only soldiers"
+    "penicillin that was cheap and easy to get by the late 1940s"
    ],
-   "links_from": "inference",
+   "links_from": "source",
    "id": "facts__place-america-1943__018",
    "written": {
     "by": "Claude Code",
@@ -805,21 +834,33 @@
     "from": "1943-07",
     "precision": "month",
     "source": "https://www.ars.usda.gov/midwest-area/peoria-il/national-center-for-agricultural-utilization-research/docs/penicillin-opening-the-era-of-antibiotics/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://globalcapitalism.history.ox.ac.uk/files/case18penicillinv2pdf",
+    "problem": "The sources tie the lower price to making more of it. They do not say the lower price is what opened it to everyone.",
+    "fix": "Reworded the links to what the sources say."
    }
   },
   {
    "kind": "fact",
    "text": "Liberty ships were built in big pieces that were then joined together. The work got better at welding too, and some of the first ships with no rivets at all came out of it.",
    "topic": "inventions",
-   "note": "By 1944 a ship took 42 days on average. In all, 2,751 were built.",
+   "note": "By 1944 a ship took 42 days on average. In all, 2,710 were finished. Some sources say 2,751.",
    "sources": [
     {
      "url": "https://www.nps.gov/articles/liberty-ships-and-victory-ships-america-s-lifeline-in-war-teaching-with-historic-places.htm",
      "title": "Liberty Ships and Victory Ships, America's Lifeline in War",
      "publisher": "National Park Service"
+    },
+    {
+     "url": "http://www.usmm.org/shipbuild.html",
+     "title": "Shipyards and Suppliers for U.S. Maritime Commission During World War II",
+     "publisher": "American Merchant Marine at War"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "ships",
@@ -849,6 +890,13 @@
     "to": "1945",
     "precision": "year",
     "source": "https://www.nps.gov/articles/liberty-ships-and-victory-ships-america-s-lifeline-in-war-teaching-with-historic-places.htm"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.usmm.org/shipbuild.html",
+    "problem": "The Park Service page gives two totals, 2,710 and 2,751. A Merchant Marine history says 2,710 is the correct count of ships finished.",
+    "fix": "Changed the total to 2,710."
    }
   },
   {
@@ -861,9 +909,14 @@
      "url": "https://aoghs.org/petroleum-in-war/oil-pipelines/",
      "title": "Big Inch Pipelines of WW II",
      "publisher": "American Oil & Gas Historical Society"
+    },
+    {
+     "url": "https://www.sas.rochester.edu/his/sites/campus-history/History/2000inchlines.pdf",
+     "title": "The Big Inch and Little Big Inch Pipelines",
+     "publisher": "Texas Eastern Transmission, hosted by University of Rochester"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "oil",
@@ -880,7 +933,7 @@
    "led_to": [
     "oil that submarines could not sink"
    ],
-   "links_from": "source for what it led to, inference for what it needed",
+   "links_from": "source",
    "id": "facts__place-america-1943__020",
    "written": {
     "by": "Claude Code",
@@ -892,6 +945,13 @@
     "from": "1943-07",
     "precision": "month",
     "source": "https://aoghs.org/petroleum-in-war/oil-pipelines/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.sas.rochester.edu/his/sites/campus-history/History/2000inchlines.pdf",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -903,9 +963,14 @@
      "url": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/",
      "title": "Nylon: A Revolution in Textiles",
      "publisher": "Science History Institute"
+    },
+    {
+     "url": "https://www.sarahsundin.com/make-it-do-stocking-shortages-in-world-war-ii/",
+     "title": "Make It Do: Stocking Shortages in World War II",
+     "publisher": "Sarah Sundin"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "nylon",
@@ -933,6 +998,13 @@
     "from": "1942",
     "precision": "year",
     "source": "https://www.sciencehistory.org/stories/magazine/nylon-a-revolution-in-textiles/"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.sarahsundin.com/make-it-do-stocking-shortages-in-world-war-ii/",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -950,9 +1022,14 @@
      "url": "https://www.nwcouncil.org/history/Aluminum/",
      "title": "Aluminum",
      "publisher": "Northwest Power and Conservation Council"
+    },
+    {
+     "url": "https://www.historylink.org/file/7264",
+     "title": "Grand Coulee Dam",
+     "publisher": "HistoryLink.org"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "dams",
@@ -982,6 +1059,13 @@
     "to": "1945",
     "precision": "year",
     "source": "https://www.nps.gov/articles/washington-grand-coulee-dam.htm"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.historylink.org/file/7264",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -993,9 +1077,14 @@
      "url": "https://www.ll.mit.edu/about/history/mit-radiation-laboratory",
      "title": "MIT Radiation Laboratory",
      "publisher": "MIT Lincoln Laboratory"
+    },
+    {
+     "url": "https://news.mit.edu/2015/how-tizard-mission-paved-way-for-MIT-research-1123",
+     "title": "How the Tizard Mission paved the way for research at MIT",
+     "publisher": "MIT News"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "radar",
@@ -1024,6 +1113,13 @@
     "to": "1945",
     "precision": "year",
     "source": "https://www.ll.mit.edu/about/history/mit-radiation-laboratory"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://news.mit.edu/2015/how-tizard-mission-paved-way-for-MIT-research-1123",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -1040,9 +1136,14 @@
      "url": "https://collections.vam.ac.uk/item/O1325102/",
      "title": "Leg splint",
      "publisher": "Victoria and Albert Museum"
+    },
+    {
+     "url": "https://eamesoffice.com/the-work/molded-plywood-leg-splint/",
+     "title": "Molded Plywood Leg Splint",
+     "publisher": "Eames Office"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "design",
@@ -1073,21 +1174,33 @@
     "to": "1945",
     "precision": "year",
     "source": "https://www.thehenryford.org/collections/explore/artifact/37520"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://eamesoffice.com/the-work/molded-plywood-leg-splint/",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
    "text": "American families saved used cooking fat in World War II and took it to the butcher. It was made into soap, medicines, and explosives.",
    "topic": "history",
-   "note": "People brought in about 537 million pounds of it.",
+   "note": "The National Archives says homes gave about 537 million pounds by July 1945. The National Park Service says about 529 million by September 1946.",
    "sources": [
     {
      "url": "https://text-message.blogs.archives.gov/2011/05/27/for-love-of-country",
      "title": "For Love of Country",
      "publisher": "National Archives"
+    },
+    {
+     "url": "https://www.nps.gov/articles/000/material-drives-on-the-world-war-ii-home-front.htm",
+     "title": "Material Drives on the World War II Home Front",
+     "publisher": "U.S. National Park Service"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "food",
@@ -1100,6 +1213,7 @@
     "a way to collect it from kitchens"
    ],
    "led_to": [
+    "soap",
     "glycerin for medicines and explosives"
    ],
    "links_from": "source",
@@ -1115,6 +1229,13 @@
     "to": "1945-07",
     "precision": "month",
     "source": "https://text-message.blogs.archives.gov/2011/05/27/for-love-of-country"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.nps.gov/articles/000/material-drives-on-the-world-war-ii-home-front.htm",
+    "problem": "The totals differ by source, and soap was missing from what it led to.",
+    "fix": "Put both totals in the note, and added soap."
    }
   }
  ]
