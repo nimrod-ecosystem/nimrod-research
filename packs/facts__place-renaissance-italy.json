@@ -647,7 +647,7 @@
     "by": "Claude Code (second reader)",
     "on": "2026-12-29",
     "source_url": "https://en.wikipedia.org/wiki/Arnold_Pannartz",
-    "problem": "One of the two printers may have been from Prague, so “from Germany” was too sure.",
+    "problem": "Only one source so far, so it needs another. One of the two printers may have been from Prague, so “from Germany” was too sure.",
     "fix": "Said that they brought the idea from Germany."
    }
   },
@@ -969,7 +969,7 @@
     "by": "Claude Code (second reader)",
     "on": "2026-12-29",
     "source_url": "https://en.wikipedia.org/wiki/Luca_della_Robbia",
-    "problem": "The source says the glaze made them last longer. It doesn’t say that they could go outside.",
+    "problem": "Only one source so far, so it needs another. The source says the glaze made them last longer. It doesn’t say that they could go outside.",
     "fix": "Took that out."
    }
   },
@@ -1077,7 +1077,7 @@
     "by": "Claude Code (second reader)",
     "on": "2026-12-29",
     "source_url": "https://www.medievalists.net/2020/07/medieval-silkworm-farming/",
-    "problem": "The source says that the city asked farmers, not that it told them.",
+    "problem": "Only one source so far, so it needs another. The source says that the city asked farmers, not that it told them.",
     "fix": "Changed the word."
    }
   },
@@ -1125,7 +1125,7 @@
     "by": "Claude Code (second reader)",
     "on": "2026-12-29",
     "source_url": "https://www.cambridge.org/core/product/827737FC0AD5BE1F90FA1AA640B14278/core-reader",
-    "problem": "",
+    "problem": "Only one source so far, so it needs another.",
     "fix": ""
    }
   },
@@ -1396,7 +1396,7 @@
     "by": "Claude Code (second reader)",
     "on": "2026-12-29",
     "source_url": "https://en.wikipedia.org/wiki/Alessandra_Macinghi_Strozzi",
-    "problem": "",
+    "problem": "Only one source so far, so it needs another.",
     "fix": ""
    }
   },
