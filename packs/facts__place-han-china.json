@@ -707,6 +707,450 @@
     "problem": "Ban Zhao did not finish it alone. Ma Xu worked on the part about astronomy.",
     "fix": "Said she helped finish it, and named Ma Xu in the note."
    }
+  },
+  {
+   "kind": "fact",
+   "text": "Four small wooden looms were found in a Chinese tomb in 2013. They are models of machines that could be set up to weave the same pattern again and again, and they are the earliest pattern looms known.",
+   "topic": "inventions",
+   "note": "The tomb is at Laoguanshan in Chengdu. Small wooden figures of weavers were found with the looms.",
+   "sources": [
+    {
+     "url": "https://www.cambridge.org/core/product/50DDD53B5889E6FF4C88FD75F0271C33/core-reader",
+     "title": "The earliest evidence of pattern looms: Han Dynasty tomb models from Chengdu, China",
+     "publisher": "Antiquity, Cambridge University Press"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "weaving",
+    "silk",
+    "machines",
+    "archaeology",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "silk thread",
+    "woodworking",
+    "simple looms"
+   ],
+   "led_to": [
+    "patterned silk",
+    "later pattern looms"
+   ],
+   "links_from": "source for what it led to, inference for what it needed",
+   "id": "facts__place-han-china__016",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0150",
+    "to": "-0101",
+    "precision": "decade",
+    "about": true,
+    "source": "https://www.cambridge.org/core/product/50DDD53B5889E6FF4C88FD75F0271C33/core-reader"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Early in the Han dynasty, China put 49 officials in charge of casting iron. About 30 ironworks from Han times have been found, and one had eight blast furnaces.",
+   "topic": "inventions",
+   "note": "The count of sites is from a paper published in 2013, so more may have been found since.",
+   "sources": [
+    {
+     "url": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf",
+     "title": "Casting iron in ancient China",
+     "publisher": "Han Rubin and Chen Jianli, Peking University"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "iron",
+    "furnaces",
+    "government",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "iron ore",
+    "charcoal",
+    "blast furnaces"
+   ],
+   "led_to": [
+    "iron farm tools",
+    "iron weapons"
+   ],
+   "links_from": "inference for what it needed, source for what it led to",
+   "id": "facts__place-han-china__017",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0202",
+    "to": "0220",
+    "precision": "year",
+    "about": true,
+    "source": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Han iron officials sent standard patterns to different ironworks. Each works used them to make its own molds, so tools made far apart could match.",
+   "topic": "inventions",
+   "note": "The researchers compare it to an early kind of mass production.",
+   "sources": [
+    {
+     "url": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf",
+     "title": "Casting iron in ancient China",
+     "publisher": "Han Rubin and Chen Jianli, Peking University"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "iron",
+    "molds",
+    "factories",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "cast iron",
+    "molds that can be used again"
+   ],
+   "led_to": [
+    "many matching tools"
+   ],
+   "links_from": "source",
+   "id": "facts__place-han-china__018",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0202",
+    "to": "0220",
+    "precision": "year",
+    "about": true,
+    "source": "https://archaeology.pku.edu.cn/2013Casting-iron-in-ancient-China.pdf"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Iron plows were slow to catch on in Han China. They cost a lot, some broke in hard soil, and an ox to pull one was a big risk for a poor family. Later the government rented out oxen or helped pay for them.",
+   "topic": "inventions",
+   "note": "The help with oxen came around the end of the Western Han or the start of the Eastern Han.",
+   "sources": [
+    {
+     "url": "https://discovery.ucl.ac.uk/id/eprint/1537421/1/Zhuang_Main%20document%20with%20full%20author%20details.pdf",
+     "title": "The cradle for the Heaven-Human Induction idealism",
+     "publisher": "University College London"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "farming",
+    "iron",
+    "oxen",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "cast iron",
+    "oxen",
+    "help with the cost"
+   ],
+   "led_to": [
+    "farming more land"
+   ],
+   "links_from": "source",
+   "id": "facts__place-han-china__019",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0100",
+    "to": "0100",
+    "precision": "century",
+    "about": true,
+    "source": "https://discovery.ucl.ac.uk/id/eprint/1537421/1/Zhuang_Main%20document%20with%20full%20author%20details.pdf"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Around the year 31, a Chinese official named Du Shi had bellows built that ran on water power. A river did the hard work of blowing air into the fires that melted iron.",
+   "topic": "inventions",
+   "note": "He became governor of Nanyang in 31, so the bellows may be a little later. None of them survive, so nobody knows just what they looked like.",
+   "sources": [
+    {
+     "url": "https://www.stdaily.com/web/English/2026-11/17/content_611619.html",
+     "title": "Shuipai: World's First Water-powered Bellows",
+     "publisher": "Science and Technology Daily"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Du_Shi",
+     "title": "Du Shi",
+     "publisher": "Wikipedia"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "iron",
+    "water power",
+    "machines",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "water wheels",
+    "bellows",
+    "furnaces for cast iron"
+   ],
+   "led_to": [
+    "more iron farm tools with less labor"
+   ],
+   "links_from": "source",
+   "id": "facts__place-han-china__020",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "0031",
+    "precision": "year",
+    "about": true,
+    "source": "https://www.stdaily.com/web/English/2026-11/17/content_611619.html"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Some Han farmers planted seeds in long trenches and pushed the soil back in as the plants grew. The trenches held water, kept off the wind, and took less seed.",
+   "topic": "inventions",
+   "note": "It is called ridge farming, or dai tian.",
+   "sources": [
+    {
+     "url": "https://www.ebsco.com/research-starters/history/early-chinese-agricultural-technology",
+     "title": "Early Chinese Agricultural Technology",
+     "publisher": "EBSCO"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "farming",
+    "plows",
+    "seeds",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "plows"
+   ],
+   "led_to": [
+    "bigger harvests",
+    "less seed used"
+   ],
+   "links_from": "source",
+   "id": "facts__place-han-china__021",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0202",
+    "to": "0220",
+    "precision": "year",
+    "about": true,
+    "source": "https://www.ebsco.com/research-starters/history/early-chinese-agricultural-technology"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "An old Chinese math book, the Nine Chapters, solves problems with up to six unknown numbers at once. It lines the numbers up in columns, much like a method taught today.",
+   "topic": "science",
+   "note": "Historians disagree about when it was written. Its parts seem to date from about 206 BC to AD 50. The oldest notes on it that survive are from 263.",
+   "sources": [
+    {
+     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/",
+     "title": "Nine Chapters on the Mathematical Art",
+     "publisher": "MacTutor, University of St Andrews"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "math",
+    "books",
+    "han china"
+   ],
+   "difficulty": "medium",
+   "needs": [
+    "counting with place value"
+   ],
+   "led_to": [
+    "the way such problems are solved now, found again later in Europe"
+   ],
+   "links_from": "inference",
+   "id": "facts__place-han-china__022",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0206",
+    "to": "0050",
+    "precision": "year",
+    "about": true,
+    "source": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "The Nine Chapters, a Chinese math book about 2,000 years old, uses negative numbers.",
+   "topic": "science",
+   "note": "Historians disagree about when the book was written.",
+   "sources": [
+    {
+     "url": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/",
+     "title": "Nine Chapters on the Mathematical Art",
+     "publisher": "MacTutor, University of St Andrews"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "math",
+    "numbers",
+    "han china"
+   ],
+   "difficulty": "medium",
+   "needs": [
+    "counting with place value"
+   ],
+   "led_to": [
+    "solving problems with many unknowns"
+   ],
+   "links_from": "inference for what it needed, source for what it led to",
+   "id": "facts__place-han-china__023",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0206",
+    "to": "0050",
+    "precision": "year",
+    "about": true,
+    "source": "https://mathshistory.st-andrews.ac.uk/HistTopics/Nine_chapters/"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "In 118 BC, Emperor Wu brought in a new bronze coin called the wuzhu. Coins of that kind were made for more than 700 years.",
+   "topic": "history",
+   "note": "The name means five zhu, which was its weight.",
+   "sources": [
+    {
+     "url": "https://www.pcgs.com/News/Wu-Zhu-One-Of-The-Longest-Lived-Coin-Types",
+     "title": "Wu Zhu: One of the Longest Lived Coin Types",
+     "publisher": "PCGS"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "money",
+    "bronze",
+    "trade",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "bronze casting"
+   ],
+   "led_to": [
+    "one kind of money people trusted"
+   ],
+   "links_from": "inference for what it needed, source for what it led to",
+   "id": "facts__place-han-china__024",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0118",
+    "precision": "year",
+    "source": "https://www.pcgs.com/News/Wu-Zhu-One-Of-The-Longest-Lived-Coin-Types"
+   }
+  },
+  {
+   "kind": "fact",
+   "text": "Fine Han lacquer cups often carry writing that says which workshop made them, when, and which officials were in charge. Some were found in graves in Mongolia, far from where they were made.",
+   "topic": "art",
+   "note": "The cups are from Noin Ula. They are from the Western Han.",
+   "sources": [
+    {
+     "url": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/11-39-4/annot-08/",
+     "title": "Lacquer Cups of the Western Han Dynasty (Noin Ula, Mongolia): An Analysis of Inscriptions",
+     "publisher": "Institute of Archaeology and Ethnography, Novosibirsk"
+    }
+   ],
+   "status": "unverified",
+   "ai_written": true,
+   "tags": [
+    "lacquer",
+    "workshops",
+    "writing",
+    "han china"
+   ],
+   "difficulty": "easy",
+   "needs": [
+    "lacquer from trees",
+    "workshops with many workers"
+   ],
+   "led_to": [
+    "goods that could be traced to their makers"
+   ],
+   "links_from": "inference",
+   "id": "facts__place-han-china__025",
+   "written": {
+    "by": "Claude Code",
+    "on": "2026-12-28"
+   },
+   "licence": "CC BY-SA 4.0",
+   "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
+   "when": {
+    "from": "-0202",
+    "to": "0009",
+    "precision": "year",
+    "about": true,
+    "source": "https://archaeology.nsc.ru/en/publications/jr-aeae-en/11-39-4/annot-08/"
+   }
   }
  ]
 }
