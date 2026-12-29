@@ -23,6 +23,8 @@ Each item carries:
 - `written`: who wrote it and when;
 - `when`: the thing's own date, or `no_date`: `timeless`, or `not yet dated`;
 - `place`, when it has one: a name, `lat` and `lon`, how it is known, and the page that gives it;
+- some have `needs` and `led_to`: what had to be there first, and what came of it. `links_from` says whether each came from a
+  `source` or is the writer's own `inference`;
 - `status`: `verified` means a second pass checked it against its source.
 
 ## Licence
