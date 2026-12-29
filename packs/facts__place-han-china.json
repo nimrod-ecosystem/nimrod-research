@@ -14,9 +14,14 @@
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.stdaily.com/web/English/2023-09/12/content_1935388.html",
+     "title": "Louche: Ancestor of the Modern Seed Drill",
+     "publisher": "Science and Technology Daily"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "farming",
@@ -37,21 +42,33 @@
     "to": "-0101",
     "precision": "century",
     "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.stdaily.com/web/English/2023-09/12/content_1935388.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "The wheelbarrow first turns up in Chinese writing in the 100 years before AD 1. Later tomb paintings show people hauling goods with one.",
+   "text": "Tomb pictures in China from the 100s show people hauling goods with a wheelbarrow. Writing from up to 200 years earlier mentions a cart that may be one too.",
    "topic": "inventions",
-   "note": "This is the date of the earliest written evidence. The invention could be older.",
+   "note": "The older writing calls it a \"deer cart\". Historians are not sure it had one wheel.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Wheelbarrow",
+     "title": "Wheelbarrow",
+     "publisher": "Wikipedia"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "transport",
@@ -68,10 +85,17 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "-0100",
-    "to": "-0001",
+    "from": "0101",
+    "to": "0200",
     "precision": "century",
-    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+    "source": "https://en.wikipedia.org/wiki/Wheelbarrow"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://en.wikipedia.org/wiki/Wheelbarrow",
+    "problem": "The early writing mentions a 'deer cart' that may have been a wheelbarrow, so it is not sure evidence. The sure evidence is tomb pictures from the 100s.",
+    "fix": "Led with the pictures, and said the older writing may mean a wheelbarrow."
    }
   },
   {
@@ -84,9 +108,14 @@
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://baike.baidu.com/en/item/Fangmatan%20Tomb%20Complex/108709",
+     "title": "Fangmatan Tomb Complex",
+     "publisher": "Baidu Baike"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "paper",
@@ -106,6 +135,13 @@
     "to": "-0141",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://baike.baidu.com/en/item/Fangmatan%20Tomb%20Complex/108709",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -118,9 +154,14 @@
      "url": "https://en.wikipedia.org/wiki/Cai_Lun",
      "title": "Cai Lun",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.newworldencyclopedia.org/entry/Cai_Lun",
+     "title": "Cai Lun",
+     "publisher": "New World Encyclopedia"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "paper",
@@ -139,26 +180,38 @@
     "from": "0105",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Cai_Lun"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.newworldencyclopedia.org/entry/Cai_Lun",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "Salt workers in Han China drilled wells hundreds of feet deep to reach salty water. Tomb pictures show tall towers lifting it up, and the salt was boiled out over furnaces.",
+   "text": "Salt workers in Han China dug wells to reach salty water underground. Tomb pictures show a tall tower where workers hauled it up in buckets, and the salt was boiled out over a fire.",
    "topic": "inventions",
-   "note": "The dates are those of the Han dynasty. The pictures are on tomb bricks from Sichuan.",
+   "note": "The pictures are on tomb bricks from Sichuan, from the later part of the Han (AD 25 to 220). Deep drilling for salt water came about 800 years later.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://books.openedition.org/pufc/25767?lang=en",
+     "title": "Types of Fuel used in the Salt Works of Sichuan and Yunnan in South-western China: A Historical Overview",
+     "publisher": "Presses universitaires de Franche-Comté"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "salt",
     "mining",
-    "bamboo",
+    "wells",
     "han china"
    ],
    "difficulty": "easy",
@@ -175,21 +228,38 @@
     "precision": "year",
     "about": true,
     "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://books.openedition.org/pufc/25767?lang=en",
+    "problem": "Wikipedia says the wells were drilled, hundreds of feet deep or more. A history of Sichuan salt says the Han pictures show dug shaft wells, and that drilling for brine began in the mid-1000s.",
+    "fix": "Said the wells were dug, and took out the depth."
    }
   },
   {
    "kind": "fact",
-   "text": "By 40 BC, a Chinese word list mentions a hammer driven by water power. It pounded grain, a job people used to do with their feet.",
+   "text": "Around AD 20, the Chinese writer Huan Tan described using water power to pound grain. People used to do that job with their feet, working a hammer that tilted.",
    "topic": "inventions",
-   "note": "The word list is a dictionary called the Jijiupian. People worked the older hammer by stepping on it.",
+   "note": "Some historians think the first water-powered pounders were simple water levers, not hammers turned by a wheel.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikipedia.org/wiki/Trip_hammer",
+     "title": "Trip hammer",
+     "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.stdaily.com/web/English/2023-10/09/content_1938276.html",
+     "title": "Water-powered Trip Hammer for Husking",
+     "publisher": "Science and Technology Daily"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "water power",
@@ -206,9 +276,17 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "-0040",
+    "from": "0020",
     "precision": "year",
-    "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+    "about": true,
+    "source": "https://en.wikipedia.org/wiki/Trip_hammer"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://en.wikipedia.org/wiki/Trip_hammer",
+    "problem": "The word list's own line, in the edition read, names the hammer but says nothing about water. Huan Tan, writing about AD 20, is the clear early mention of water power.",
+    "fix": "Moved the fact from the word list (40 BC) to Huan Tan (about AD 20)."
    }
   },
   {
@@ -220,9 +298,14 @@
      "url": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty",
      "title": "Science and technology of the Han dynasty",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://donwagner.dk/EncIt/EncIt.html",
+     "title": "Ferrous metallurgy in Han China",
+     "publisher": "Donald B. Wagner"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "iron",
@@ -242,6 +325,13 @@
     "from": "-0117",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Science_and_technology_of_the_Han_dynasty"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://donwagner.dk/EncIt/EncIt.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -253,9 +343,14 @@
      "url": "https://en.wikipedia.org/wiki/Discourses_on_Salt_and_Iron",
      "title": "Discourses on Salt and Iron",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.chinaknowledge.de/Literature/Diverse/yantielun.html",
+     "title": "Yantielun",
+     "publisher": "ChinaKnowledge.de"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "salt",
@@ -275,21 +370,33 @@
     "from": "-0081",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Discourses_on_Salt_and_Iron"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.chinaknowledge.de/Literature/Diverse/yantielun.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "Zhang Qian left the Han court in 138 BC to find allies in the west. He was captured on the way and held for years, but he got home in 125 BC with news of lands China knew little about.",
+   "text": "Zhang Qian left the Han court in 138 BC to find allies in the west. He was captured on the way and held for years, but he got home around 125 BC with news of lands China knew little about.",
    "topic": "history",
-   "note": "What he reported helped open the trade routes now called the Silk Road.",
+   "note": "Some sources say he got home in 126 BC. What he reported helped open the trade routes now called the Silk Road.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Zhang_Qian",
      "title": "Zhang Qian",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.chinaknowledge.de/History/Han/personszhangqian.html",
+     "title": "Zhang Qian",
+     "publisher": "ChinaKnowledge.de"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "explorers",
@@ -309,21 +416,33 @@
     "to": "-0125",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Zhang_Qian"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.chinaknowledge.de/History/Han/personszhangqian.html",
+    "problem": "Sources disagree about the year Zhang Qian got home: 126 or 125 BC.",
+    "fix": "Said about 125 BC, and put both years in the note."
    }
   },
   {
    "kind": "fact",
-   "text": "Work on the walls of Chang'an, the Han capital, was finished in 191 BC. Well over 100,000 people were called up to build them, for 30 days at a time.",
+   "text": "Work on the walls of Chang'an, the Han capital, was finished in 190 BC. Twice, more than 140,000 men and women were called up to build them, for 30 days each time.",
    "topic": "history",
-   "note": "The source gives 146,000 to 290,000 workers, and 20,000 convicts who worked all the time.",
+   "note": "The Book of Han counts 146,000 people the first time and 145,000 the second, and 20,000 convicts besides. Some sources say 191 BC.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Chang'an",
      "title": "Chang'an",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://24histories.com/hanshu/003",
+     "title": "Volume 2: Annals of Emperor Hui (Book of Han)",
+     "publisher": "24 Histories"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "cities",
@@ -339,23 +458,40 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "-0191",
+    "from": "-0190",
     "precision": "year",
-    "source": "https://en.wikipedia.org/wiki/Chang'an"
+    "source": "https://24histories.com/hanshu/003"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://24histories.com/hanshu/003",
+    "problem": "The Book of Han has the walls finished in the ninth month of Emperor Hui's fifth year, which is 190 BC, not 191. It also gives the number of workers for each of two call-ups.",
+    "fix": "Changed the year to 190 BC, and gave the two call-ups."
    }
   },
   {
    "kind": "fact",
-   "text": "China got a new calendar in 104 BC. The historian Sima Qian helped make it. It is the oldest Chinese calendar whose full math has survived.",
+   "text": "China got a new calendar in 104 BC. The historian Sima Qian helped make it. A later version, from about AD 5, is the oldest Chinese calendar system whose full instructions have survived.",
    "topic": "science",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Sima_Qian",
      "title": "Sima Qian",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.chinaknowledge.de/History/Han/personssimaqian.html",
+     "title": "Sima Qian",
+     "publisher": "ChinaKnowledge.de"
+    },
+    {
+     "url": "https://shs.hal.science/halshs-01333536/document",
+     "title": "Mercury and the Case for Plural Planetary Traditions in Early Imperial China",
+     "publisher": "Daniel Patrick Morgan, on HAL"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "calendars",
@@ -375,20 +511,33 @@
     "from": "-0104",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Sima_Qian"
+   },
+   "note": "The calendar of 104 BC is called the Taichu, and the later one the Triple Concordance.",
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://shs.hal.science/halshs-01333536/document",
+    "problem": "The oldest Chinese calendar system whose full instructions survive is the next one, from about AD 5, which was built on this one.",
+    "fix": "Said that instead."
    }
   },
   {
    "kind": "fact",
-   "text": "In 112 BC, the Han government set up an office for music. It collected folk songs and ballads, and poems in that style are still called by its name, yuefu.",
+   "text": "Under Emperor Wu, who ruled from 141 to 87 BC, the Han government had an office for music. It collected songs, and poems in that style are still called by its name, yuefu.",
    "topic": "art",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Yuefu",
      "title": "Yuefu",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.chinaknowledge.de/Literature/Poetry/yuefu.html",
+     "title": "yuefu, songs of the Music Bureau",
+     "publisher": "ChinaKnowledge.de"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "music",
@@ -404,9 +553,18 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "-0112",
+    "from": "-0141",
+    "to": "-0087",
     "precision": "year",
-    "source": "https://en.wikipedia.org/wiki/Yuefu"
+    "source": "http://www.chinaknowledge.de/Literature/Poetry/yuefu.html"
+   },
+   "note": "An older office of music existed before the Han. Sources give 120 BC or 112 BC for Emperor Wu's.",
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.chinaknowledge.de/Literature/Poetry/yuefu.html",
+    "problem": "The office was not new in 112 BC. There was one under the Qin before the Han, and sources give different years for Emperor Wu's.",
+    "fix": "Took out the year, and tied it to Emperor Wu's reign."
    }
   },
   {
@@ -419,9 +577,14 @@
      "url": "https://en.wikipedia.org/wiki/Mawangdui",
      "title": "Mawangdui",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.art-and-archaeology.com/china/hunan/pm02.html",
+     "title": "Funeral Banner of Lady Dai",
+     "publisher": "Art and Archaeology"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "silk",
@@ -442,6 +605,13 @@
     "precision": "decade",
     "about": true,
     "source": "https://en.wikipedia.org/wiki/Mawangdui"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.art-and-archaeology.com/china/hunan/pm02.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -453,9 +623,14 @@
      "url": "https://en.wikipedia.org/wiki/Flying_Horse_of_Gansu",
      "title": "Flying Horse of Gansu",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://chinaheritageguide.com/artifacts/bronze-galloping-horse",
+     "title": "Bronze Galloping Horse",
+     "publisher": "China Heritage Guide"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "bronze",
@@ -477,21 +652,33 @@
     "precision": "century",
     "about": true,
     "source": "https://en.wikipedia.org/wiki/Flying_Horse_of_Gansu"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://chinaheritageguide.com/artifacts/bronze-galloping-horse",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "A woman, Ban Zhao, finished one of the great histories of China. Her brother Ban Gu died in the year 92 before it was done, and the book was complete by 111.",
+   "text": "A woman, Ban Zhao, helped finish one of the great histories of China. Her brother Ban Gu died in the year 92 before it was done, and the book was complete by 111.",
    "topic": "history",
-   "note": "Their father started the work that became the Book of Han.",
+   "note": "Their father started the work that became the Book of Han. A scholar named Ma Xu helped with the part about astronomy.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Book_of_Han",
      "title": "Book of Han",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "http://www.chinaknowledge.de/History/Han/personsbanzhao.html",
+     "title": "Ban Zhao",
+     "publisher": "ChinaKnowledge.de"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "writers",
@@ -512,6 +699,13 @@
     "to": "0111",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Book_of_Han"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "http://www.chinaknowledge.de/History/Han/personsbanzhao.html",
+    "problem": "Ban Zhao did not finish it alone. Ma Xu worked on the part about astronomy.",
+    "fix": "Said she helped finish it, and named Ma Xu in the note."
    }
   }
  ]

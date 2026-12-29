@@ -13,9 +13,14 @@
      "url": "https://en.wikipedia.org/wiki/Victory_garden",
      "title": "Victory garden",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://boundarystones.weta.org/2017/05/25/eleanor-and-dianas-victory-garden",
+     "title": "Eleanor and Diana's Victory Garden",
+     "publisher": "WETA Boundary Stones"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "gardens",
@@ -35,20 +40,32 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Victory_garden"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://boundarystones.weta.org/2017/05/25/eleanor-and-dianas-victory-garden",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "During World War II, about a third of the vegetables grown in the United States came from victory gardens. People planted them in yards and parks.",
+   "text": "In 1944, victory gardens grew about 40 percent of the fresh vegetables in the United States. People planted them in yards, parks, and empty lots.",
    "topic": "food",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/Victory_garden",
      "title": "Victory garden",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.nps.gov/articles/000/victory-gardens-on-the-world-war-ii-home-front.htm",
+     "title": "Victory Gardens on the World War II Home Front",
+     "publisher": "U.S. National Park Service"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "gardens",
@@ -65,11 +82,17 @@
    "licence": "CC BY-SA 4.0",
    "credit": "Nimrod research (nimrod-research), in its own words from the sources listed",
    "when": {
-    "from": "1942",
-    "to": "1945",
+    "from": "1944",
     "precision": "year",
-    "about": true,
-    "source": "https://en.wikipedia.org/wiki/Victory_garden"
+    "source": "https://www.nps.gov/articles/000/victory-gardens-on-the-world-war-ii-home-front.htm"
+   },
+   "note": "Some sources say about a third for the whole war. Both are estimates.",
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.nps.gov/articles/000/victory-gardens-on-the-world-war-ii-home-front.htm",
+    "problem": "The usual figure is 40 percent, for 1944. The third in Wikipedia has no year.",
+    "fix": "Changed it to about 40 percent in 1944."
    }
   },
   {
@@ -81,9 +104,14 @@
      "url": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States",
      "title": "Rationing in the United States",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.nps.gov/articles/000/sugar-the-first-and-last-food-rationed-on-the-world-war-ii-home-front.htm",
+     "title": "Sugar: The First and Last Food Rationed on the World War II Home Front",
+     "publisher": "U.S. National Park Service"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "rationing",
@@ -103,6 +131,13 @@
     "from": "1942-05",
     "precision": "month",
     "source": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.nps.gov/articles/000/sugar-the-first-and-last-food-rationed-on-the-world-war-ii-home-front.htm",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -114,9 +149,14 @@
      "url": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States",
      "title": "Rationing in the United States",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://en.wikisource.org/wiki/America's_Highways_1776%E2%80%931976:_A_History_of_the_Federal-Aid_Program/Part_1/Chapter_11",
+     "title": "America's Highways 1776-1976, Part 1, Chapter 11",
+     "publisher": "Federal Highway Administration, on Wikisource"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "rationing",
@@ -138,6 +178,13 @@
     "precision": "year",
     "about": true,
     "source": "https://en.wikipedia.org/wiki/Rationing_in_the_United_States"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://en.wikisource.org/wiki/America's_Highways_1776%E2%80%931976:_A_History_of_the_Federal-Aid_Program/Part_1/Chapter_11",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -150,9 +197,14 @@
      "url": "https://en.wikipedia.org/wiki/1943_steel_cent",
      "title": "1943 steel cent",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.money.org/money-museum/virtual-exhibits-1943-1944cents/",
+     "title": "1943 and 1944 Cents",
+     "publisher": "American Numismatic Association"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "money",
@@ -172,6 +224,13 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/1943_steel_cent"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.money.org/money-museum/virtual-exhibits-1943-1944cents/",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -183,9 +242,14 @@
      "url": "https://en.wikipedia.org/wiki/Rosie_the_Riveter",
      "title": "Rosie the Riveter",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.nrm.org/2009/10/norman-rockwell-in-the-1940s-a-view-of-the-american-homefront-2/",
+     "title": "Norman Rockwell in the 1940s: A View of the American Homefront",
+     "publisher": "Norman Rockwell Museum"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "painting",
@@ -205,6 +269,13 @@
     "from": "1943-05-29",
     "precision": "day",
     "source": "https://en.wikipedia.org/wiki/Rosie_the_Riveter"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.nrm.org/2009/10/norman-rockwell-in-the-1940s-a-view-of-the-american-homefront-2/",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -216,9 +287,14 @@
      "url": "https://en.wikipedia.org/wiki/Rosie_the_Riveter",
      "title": "Rosie the Riveter",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.shu.edu/human-development-culture-media/news/creator-of-we-can-do-it-poster-uncovered.html",
+     "title": "Creator of 'We Can Do It!' Poster Uncovered",
+     "publisher": "Seton Hall University"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "posters",
@@ -238,6 +314,13 @@
     "from": "1943-02",
     "precision": "month",
     "source": "https://en.wikipedia.org/wiki/Rosie_the_Riveter"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.shu.edu/human-development-culture-media/news/creator-of-we-can-do-it-poster-uncovered.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -249,9 +332,14 @@
      "url": "https://en.wikipedia.org/wiki/Four_Freedoms_(Rockwell)",
      "title": "Four Freedoms (Rockwell)",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.nrm.org/2012/10/collections-four-freedoms/",
+     "title": "Collections: Norman Rockwell's Four Freedoms",
+     "publisher": "Norman Rockwell Museum"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "painting",
@@ -270,6 +358,13 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Four_Freedoms_(Rockwell)"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.nrm.org/2012/10/collections-four-freedoms/",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -282,9 +377,14 @@
      "url": "https://en.wikipedia.org/wiki/Duct_tape",
      "title": "Duct tape",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.backthenhistory.com/articles/the-history-of-duct-tape",
+     "title": "The History of Duct Tape",
+     "publisher": "Back Then History"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "tape",
@@ -304,6 +404,13 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/Duct_tape"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.backthenhistory.com/articles/the-history-of-duct-tape",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -315,9 +422,14 @@
      "url": "https://en.wikipedia.org/wiki/History_of_penicillin",
      "title": "History of penicillin",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary",
+     "title": "The Enduring Mystery of \"Moldy Mary\"",
+     "publisher": "USDA Agricultural Research Service"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "medicine",
@@ -336,6 +448,13 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/History_of_penicillin"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://scientificdiscoveries.ars.usda.gov/tellus/stories/articles/enduring-mystery-moldy-mary",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -347,9 +466,14 @@
      "url": "https://en.wikipedia.org/wiki/Streptomycin",
      "title": "Streptomycin",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.ch.ic.ac.uk/rzepa/blog/?p=6859",
+     "title": "Streptomycin: a case study in the progress of science",
+     "publisher": "Henry Rzepa, Imperial College London"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "medicine",
@@ -368,6 +492,13 @@
     "from": "1943-10-19",
     "precision": "day",
     "source": "https://en.wikipedia.org/wiki/Streptomycin"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.ch.ic.ac.uk/rzepa/blog/?p=6859",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -379,9 +510,14 @@
      "url": "https://en.wikipedia.org/wiki/ENIAC",
      "title": "ENIAC",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-invention-of-the-computer/eniac-life-size-model-of-the-first-vacuum-tube-computer.html",
+     "title": "ENIAC: life-size model of the first vacuum-tube computer",
+     "publisher": "Heinz Nixdorf MuseumsForum"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "computers",
@@ -401,20 +537,32 @@
     "to": "1945",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/ENIAC"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.hnf.de/en/permanent-exhibition/exhibition-areas/the-invention-of-the-computer/eniac-life-size-model-of-the-first-vacuum-tube-computer.html",
+    "problem": "",
+    "fix": ""
    }
   },
   {
    "kind": "fact",
-   "text": "A professional baseball league for women started in the United States in 1943. The first tryouts were at Wrigley Field in Chicago.",
+   "text": "A professional baseball league for women started in the United States in 1943. The final tryouts were at Wrigley Field in Chicago.",
    "topic": "sports",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/All-American_Girls_Professional_Baseball_League",
      "title": "All-American Girls Professional Baseball League",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.aagpbl.org/articles/show/36",
+     "title": "AAGPBL History: Diamonds are a Girl's Best Friend",
+     "publisher": "All-American Girls Professional Baseball League"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "baseball",
@@ -433,6 +581,14 @@
     "from": "1943",
     "precision": "year",
     "source": "https://en.wikipedia.org/wiki/All-American_Girls_Professional_Baseball_League"
+   },
+   "note": "In the first season the game was a mix of softball and baseball, with underhand pitching.",
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.aagpbl.org/articles/show/36",
+    "problem": "The league's own history says tryouts were held around the country first. The ones at Wrigley Field were the last.",
+    "fix": "Changed first tryouts to final tryouts."
    }
   },
   {
@@ -444,9 +600,14 @@
      "url": "https://en.wikipedia.org/wiki/Oklahoma!",
      "title": "Oklahoma!",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.history.com/this-day-in-history/march-31/oklahoma-premieres-on-broadway",
+     "title": "Oklahoma! premieres on Broadway",
+     "publisher": "History.com"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "musicals",
@@ -465,6 +626,13 @@
     "from": "1943-03-31",
     "precision": "day",
     "source": "https://en.wikipedia.org/wiki/Oklahoma!"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.history.com/this-day-in-history/march-31/oklahoma-premieres-on-broadway",
+    "problem": "",
+    "fix": ""
    }
   },
   {
@@ -476,9 +644,14 @@
      "url": "https://en.wikipedia.org/wiki/The_Little_Prince",
      "title": "The Little Prince",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.finebooksmagazine.com/fine-books-news/little-prince-subject-major-exhibit-morgan-library",
+     "title": "The Little Prince is the Subject of a Major Exhibit at the Morgan Library",
+     "publisher": "Fine Books & Collections"
     }
    ],
-   "status": "unverified",
+   "status": "verified",
    "ai_written": true,
    "tags": [
     "books",
@@ -497,6 +670,13 @@
     "from": "1943-04",
     "precision": "month",
     "source": "https://en.wikipedia.org/wiki/The_Little_Prince"
+   },
+   "check": {
+    "by": "Claude Code (second reader)",
+    "on": "2026-12-28",
+    "source_url": "https://www.finebooksmagazine.com/fine-books-news/little-prince-subject-major-exhibit-morgan-library",
+    "problem": "",
+    "fix": ""
    }
   }
  ]
