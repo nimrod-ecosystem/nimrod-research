@@ -255,6 +255,42 @@
             }
           }
         },
+        "needs": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10,
+          "description": "What had to be there first, a few words each (2026-12-28, for research trees)."
+        },
+        "led_to": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          },
+          "maxItems": 10,
+          "description": "What came of it, a few words each. Empty when no source says."
+        },
+        "links_from": {
+          "type": "object",
+          "description": "Where needs and led_to come from: one of the sources, or the writer's own inference. An inference is not shown to readers as history.",
+          "properties": {
+            "needs": {
+              "enum": [
+                "source",
+                "inference"
+              ]
+            },
+            "led_to": {
+              "enum": [
+                "source",
+                "inference"
+              ]
+            }
+          }
+        },
         "timelines": {
           "type": "array",
           "items": {

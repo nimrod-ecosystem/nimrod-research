@@ -744,7 +744,10 @@
     "patterned silk traded along the Silk Road",
     "later pattern looms"
    ],
-   "links_from": "source for what it led to, inference for what it needed",
+   "links_from": {
+    "needs": "inference",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__016",
    "written": {
     "by": "Claude Code",
@@ -802,7 +805,10 @@
     "iron farm tools",
     "iron weapons"
    ],
-   "links_from": "inference for what it needed, source for what it led to",
+   "links_from": {
+    "needs": "inference",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__017",
    "written": {
     "by": "Claude Code",
@@ -851,7 +857,10 @@
    "led_to": [
     "many matching tools"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__018",
    "written": {
     "by": "Claude Code",
@@ -908,7 +917,10 @@
    "led_to": [
     "plowing with oxen in more places"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__019",
    "written": {
     "by": "Claude Code",
@@ -970,7 +982,10 @@
    "led_to": [
     "more iron farm tools with less labor"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__020",
    "written": {
     "by": "Claude Code",
@@ -1025,7 +1040,10 @@
     "bigger harvests",
     "less seed used"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__021",
    "written": {
     "by": "Claude Code",
@@ -1084,7 +1102,10 @@
    "led_to": [
     "math teaching in China and nearby countries for centuries"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__022",
    "written": {
     "by": "Claude Code",
@@ -1142,7 +1163,10 @@
     "problems with several unknown numbers"
    ],
    "led_to": [],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__023",
    "written": {
     "by": "Claude Code",
@@ -1197,7 +1221,10 @@
    "led_to": [
     "one main coin in place of many kinds"
    ],
-   "links_from": "inference for what it needed, source for what it led to",
+   "links_from": {
+    "needs": "inference",
+    "led_to": "source"
+   },
    "id": "facts__place-han-china__024",
    "written": {
     "by": "Claude Code",
@@ -1251,7 +1278,10 @@
    "led_to": [
     "goods that could be traced to their makers"
    ],
-   "links_from": "inference",
+   "links_from": {
+    "needs": "inference",
+    "led_to": "inference"
+   },
    "id": "facts__place-han-china__025",
    "written": {
     "by": "Claude Code",

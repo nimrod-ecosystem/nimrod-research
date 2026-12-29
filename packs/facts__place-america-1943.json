@@ -713,7 +713,10 @@
    "led_to": [
     "synthetic rubber for tires"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__016",
    "written": {
     "by": "Claude Code",
@@ -768,7 +771,10 @@
    "led_to": [
     "enough penicillin for wounded soldiers"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__017",
    "written": {
     "by": "Claude Code",
@@ -822,7 +828,10 @@
    "led_to": [
     "penicillin that was cheap and easy to get by the late 1940s"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__018",
    "written": {
     "by": "Claude Code",
@@ -877,7 +886,10 @@
    "led_to": [
     "ships built in weeks"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__019",
    "written": {
     "by": "Claude Code",
@@ -933,7 +945,10 @@
    "led_to": [
     "oil that submarines could not sink"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__020",
    "written": {
     "by": "Claude Code",
@@ -986,7 +1001,10 @@
    "led_to": [
     "parachutes without silk from Japan"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__021",
    "written": {
     "by": "Claude Code",
@@ -1046,7 +1064,10 @@
    "led_to": [
     "aluminum for planes"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__022",
    "written": {
     "by": "Claude Code",
@@ -1100,7 +1121,10 @@
     "radar small enough for planes",
     "landing planes in fog"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__023",
    "written": {
     "by": "Claude Code",
@@ -1161,7 +1185,10 @@
    "led_to": [
     "molded plywood furniture"
    ],
-   "links_from": "source for what it led to, inference for what it needed",
+   "links_from": {
+    "needs": "inference",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__024",
    "written": {
     "by": "Claude Code",
@@ -1216,7 +1243,10 @@
     "soap",
     "glycerin for medicines and explosives"
    ],
-   "links_from": "source",
+   "links_from": {
+    "needs": "source",
+    "led_to": "source"
+   },
    "id": "facts__place-america-1943__025",
    "written": {
     "by": "Claude Code",
