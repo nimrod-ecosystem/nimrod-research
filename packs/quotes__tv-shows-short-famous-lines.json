@@ -181,7 +181,10 @@
    },
    "licence": "short quotation",
    "credit": "Basil Fawlty (played by John Cleese), Fawlty Towers, \"The Germans\", 1975",
-   "no_date": "not yet dated"
+   "no_date": "not yet dated",
+   "panels": [
+    "trivia"
+   ]
   },
   {
    "kind": "quote",
@@ -228,7 +231,10 @@
    },
    "licence": "short quotation",
    "credit": "The Soup Nazi (Yev Kassem, played by Larry Thomas), Seinfeld, \"The Soup Nazi\", 1995",
-   "no_date": "not yet dated"
+   "no_date": "not yet dated",
+   "panels": [
+    "trivia"
+   ]
   },
   {
    "kind": "quote",
@@ -274,7 +280,10 @@
    },
    "licence": "short quotation",
    "credit": "Jean-Luc Picard (played by Patrick Stewart), Star Trek: The Next Generation",
-   "no_date": "not yet dated"
+   "no_date": "not yet dated",
+   "panels": [
+    "trivia"
+   ]
   },
   {
    "kind": "quote",
@@ -320,7 +329,10 @@
    },
    "licence": "short quotation",
    "credit": "Jean-Luc Picard (played by Patrick Stewart), Star Trek: The Next Generation",
-   "no_date": "not yet dated"
+   "no_date": "not yet dated",
+   "panels": [
+    "trivia"
+   ]
   },
   {
    "kind": "quote",
@@ -408,7 +420,10 @@
    },
    "licence": "short quotation",
    "credit": "Baldrick (played by Tony Robinson), Blackadder the Third",
-   "no_date": "not yet dated"
+   "no_date": "not yet dated",
+   "panels": [
+    "trivia"
+   ]
   },
   {
    "kind": "quote",
