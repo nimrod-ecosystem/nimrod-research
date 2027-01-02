@@ -2241,6 +2241,11 @@
      "url": "https://en.wikipedia.org/wiki/Pangolin",
      "title": "Pangolin",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.ifaw.org/journal/faq-pangolins",
+     "title": "FAQ: pangolins",
+     "publisher": "International Fund for Animal Welfare"
     }
    ],
    "status": "verified",
@@ -2271,12 +2276,22 @@
    "kind": "fact",
    "text": "The kakapo of New Zealand is the heaviest parrot in the world, and it is the only parrot that can't fly.",
    "topic": "animals",
-   "note": "A male weighs about 4.4 pounds. Kakapo are active at night.",
+   "note": "A male usually weighs about 4 to 9 pounds. Kakapo are active at night.",
    "sources": [
     {
      "url": "https://en.wikipedia.org/wiki/K%C4%81k%C4%81p%C5%8D",
      "title": "Kākāpō",
      "publisher": "Wikipedia"
+    },
+    {
+     "url": "https://www.doc.govt.nz/nature/native-animals/birds/birds-a-z/kakapo/",
+     "title": "Kākāpō",
+     "publisher": "New Zealand Department of Conservation"
+    },
+    {
+     "url": "https://nzbirdsonline.org.nz/species/kakapo",
+     "title": "Kākāpō",
+     "publisher": "New Zealand Birds Online"
     }
    ],
    "status": "verified",
