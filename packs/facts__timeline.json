@@ -364,12 +364,11 @@
     "precision": "century"
    },
    "place": {
-    "name": "Aucilla River, Florida",
-    "lat": 30.0858,
-    "lon": -83.9903,
-    "note": "the river; the dig was at Page-Ladson",
+    "name": "Page-Ladson, Florida",
+    "lat": 30.1702,
+    "lon": -83.9577,
     "known": "record",
-    "source": "https://en.wikipedia.org/wiki/Aucilla_River"
+    "source": "https://www.wikidata.org/wiki/Q3485462"
    }
   },
   {
@@ -418,7 +417,7 @@
    "kind": "fact",
    "text": "By about 5000 BC, people in what is now Serbia were heating colorful rocks to get copper metal out of them. It is some of the earliest copper smelting known.",
    "topic": "inventions",
-   "note": "Smelting means using heat to get metal out of rock. The colors that seem to have mattered were black and green. The 2015 study called it the earliest found. Archaeology magazine gives that to Yumuktepe in Turkey, at about the same date, and says people at Gre Filla, also in Turkey, may have tried smelting copper 9,000 years ago. That is not confirmed.",
+   "note": "Smelting means using heat to get metal out of rock. The colors that seem to have mattered were black and green. The 2015 study called it the earliest found. Archaeology magazine gives that to Yumuktepe in Türkiye, at about the same date, and says people at Gre Filla, also in Türkiye, may have tried smelting copper 9,000 years ago. That is not confirmed.",
    "sources": [
     {
      "url": "https://discovery.ucl.ac.uk/id/eprint/1470180/",
@@ -528,7 +527,7 @@
    "kind": "fact",
    "text": "Some researchers think that Homo naledi, an extinct human relative with a small brain, buried its dead in a cave in South Africa more than 240,000 years ago. Others say that the evidence does not show burial.",
    "topic": "science",
-   "note": "Some of the remains are dated between 335,000 and 241,000 years ago. The burial study came out in 2023 and was revised in 2025. For: Parts of the skeletons were still joined together, which suggests that the bodies were covered quickly. The team says that sliding or slumping mud does not explain it. Against: Another team checked the soil data in the first version of the study, and could not find the differences that were said to mark a burial pit. The burial team has since redone that part. One reviewer of the 2025 version was convinced, but another found the evidence incomplete, because it is not known for sure how the bodies got into the cave chamber.",
+   "note": "Some of the remains are dated between 335,000 and 241,000 years ago. The burial study came out in 2023 and was revised in 2025. For: Parts of the skeletons were still joined together, which suggests that the bodies were covered quickly. The team says that sliding or slumping sediment does not explain it. Against: Another team checked the soil data in the first version of the study, and could not find the differences that were said to mark a burial pit. The burial team has since redone that part. One reviewer of the 2025 version was convinced, but another found the evidence incomplete, because it is not known for sure how the bodies got into the cave chamber.",
    "sources": [
     {
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12401548/",
@@ -746,6 +745,7 @@
     "name": "Raqefet Cave, Israel",
     "lat": 32.654,
     "lon": 35.0774,
+    "note": "one cave where early brewing has been claimed",
     "known": "record",
     "source": "https://www.wikidata.org/wiki/Q13581163"
    }
@@ -754,7 +754,7 @@
    "kind": "fact",
    "text": "At least 37 groups of large animals had vanished from North America by about 11,700 years ago. Some scientists think that human hunters were the main cause, and others blame the changing climate.",
    "topic": "nature",
-   "note": "The groups counted are genera, which are sets of closely related species. Some researchers think that people and climate both played a part. For: For people as the cause: a review of the evidence worldwide found strong support for human pressure, and little for climate. It says that in eastern North America large animals were already declining in a fairly mild period, before a cold spell that has been suggested as the cause. Against: For climate as the cause: a study of dated remains in North America found that the animals declined as temperatures fell, with no lasting link to the number of people.",
+   "note": "The groups counted are genera, which are sets of closely related species. Some researchers think that people and climate both played a part. People as the cause: A review of the evidence worldwide found strong support for human pressure, and little for climate. It says that in eastern North America large animals were already declining in a fairly mild period, before a cold spell that has been suggested as the cause. Climate as the cause: A study of dated remains in North America found that the animals declined as temperatures fell, with no lasting link to the number of people.",
    "sources": [
     {
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11895740/",
@@ -1706,7 +1706,7 @@
    "kind": "fact",
    "text": "Around 1740 BC, children in the city of Nippur, in what is now Iraq, were learning to write on clay in a small house. Old lessons were often thrown into bins so that the clay could be used again.",
    "topic": "history",
-   "note": "The house is called House F. Scholars widely take it to be a scribal school. The book gives its main use as the early years of King Samsu-iluna (1749 to 1712 BC), and more than 1,400 tablets and pieces were found in 1952. It puts the age of beginners at probably five or six.",
+   "note": "The house is called House F. Scholars widely take it to be a scribal school. Back to School in Babylonia, a book from the University of Chicago, gives its main use as the early years of King Samsu-iluna (1749 to 1712 BC), and more than 1,400 tablets and pieces were found in 1952. It puts the age of beginners at probably five or six.",
    "sources": [
     {
      "url": "https://isac.uchicago.edu/sites/default/files/uploads/shared/docs/Publications/ISACMP/isacmp1.pdf",
@@ -1868,7 +1868,7 @@
    "kind": "fact",
    "text": "More than 3,000 years ago, hunter-gatherers in what is now Louisiana built five mounds and six great curved ridges of earth, carrying the soil by the basket. Some of the stone they used came from as far as 1,000 miles away.",
    "topic": "history",
-   "note": "Poverty Point. The name comes from a later plantation; little is known of the builders' own name or language. This National Park Service page gives 1700 to 1100 BC. Another of its pages gives roughly 1650 to 700 BC. A 2024 study argues that the earthworks went up quickly, in about 1350 to 1250 BC.",
+   "note": "Poverty Point. The name comes from a later plantation; little is known of the builders' own name or language. One National Park Service page gives 1700 to 1100 BC. Another gives roughly 1650 to 700 BC. A 2024 study argues that the earthworks went up quickly, in about 1350 to 1250 BC.",
    "sources": [
     {
      "url": "https://www.nps.gov/articles/000/monumental-earthworks-of-poverty-point-world-heritage-site.htm",
@@ -1984,7 +1984,7 @@
    "kind": "fact",
    "text": "More than 3,000 years ago, the kings of Shang China asked their ancestors and gods about the weather. Heat was used to crack a tortoise shell or an ox bone, the cracks were read as the answer, and questions such as whether it would rain were often carved on the same piece.",
    "topic": "history",
-   "note": "The Smithsonian shell carries two inscriptions about rain and one about a hunt that took twenty deer, and it is dated about 1250 to 1200 BC. Sources differ on who read the cracks: the Smithsonian says a shaman, and JSTOR Daily says the king himself. The text leaves it open.",
+   "note": "A shell at the Smithsonian carries two inscriptions about rain and one about a hunt that took twenty deer, and it is dated about 1250 to 1200 BC. Sources differ on who read the cracks: the Smithsonian says a shaman, and JSTOR Daily says the king himself.",
    "sources": [
     {
      "url": "https://asia-archive.si.edu/learn/for-educators/teaching-china-with-the-smithsonian/explore-by-object/inscribed-tortoise-shell-oracle-bone/",
@@ -2043,7 +2043,7 @@
    "kind": "fact",
    "text": "About 2,800 years ago, Lapita people sailed to Tonga and settled there, becoming the first known people in Polynesia. The date comes from pieces of coral that they had used as files to smooth things such as wood.",
    "topic": "geography",
-   "note": "The paper dates the oldest file from Nukuleka to 2838 years before present, give or take 8. The date here is kept to a century: the 800s BC. 'First' is the paper's own claim for Polynesia.",
+   "note": "The paper dates the oldest file from Nukuleka to 2838 years before present, give or take 8. The date is given to the century, the 800s BC. The study's authors call this the first settlement in Polynesia.",
    "sources": [
     {
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3492438/",
@@ -2097,7 +2097,7 @@
    "kind": "fact",
    "text": "People in West Africa were making iron by about 2,400 years ago, and perhaps centuries earlier. Some historians think that Africans south of the Sahara invented iron smelting on their own, and others think that the skill reached them from the north.",
    "topic": "inventions",
-   "note": "Vansina says the early sites cannot be dated more closely than 840 to 420 BC, because radiocarbon dates from those centuries all come out alike. Claims of much older iron, near 2000 BC at Oboui in the Central African Republic, are disputed. For: Vansina says that if the earliest true dates fall before 800 BC, they would support a separate invention. Some radiocarbon dates for smelting south of the Sahara are older than known ironworking in Carthage or Meroe, the places it was once thought to have come from, and the archaeologists Eggert and Holl have argued for a separate invention. Against: Many early dates are insecure, because the dated material may not belong with the iron. Vansina adds that if the true dates fall after 800 BC, the case for borrowing is stronger.",
+   "note": "The historian Jan Vansina says the early sites cannot be dated more closely than 840 to 420 BC, because radiocarbon dates from those centuries all come out alike. Claims of much older iron, near 2000 BC at Oboui in the Central African Republic, are disputed. For: Vansina says that if the earliest true dates fall before 800 BC, they would support a separate invention. Some radiocarbon dates for smelting south of the Sahara are older than known ironworking in Carthage or Meroe, the places it was once thought to have come from, and the archaeologists Eggert and Holl have argued for a separate invention. Against: Many early dates are insecure, because the dated material may not belong with the iron. Vansina adds that if the true dates fall after 800 BC, the case for borrowing is stronger.",
    "sources": [
     {
      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/41F1892C8476F077008D2C08AAA4085E/S0361541300004101a.pdf/linguistic-evidence-for-the-introduction-of-ironworking-into-bantu-speaking-africa.pdf",
@@ -2190,7 +2190,7 @@
    "kind": "fact",
    "text": "Travelers on official business in the Persian Empire carried a sealed document that said how much food they should be given along the road. Clerks wrote down food handed out to travelers, workers, and others on clay tablets, and thousands of these tablets were found at Persepolis.",
    "topic": "history",
-   "note": "The tablets edited so far date from 509 to 493 BC, in the reign of Darius I. 'On official business' is our reading of ISAC's 'state sphere' of the economy.",
+   "note": "The tablets edited so far date from 509 to 493 BC, in the reign of Darius I.",
    "sources": [
     {
      "url": "https://isac.uchicago.edu/research/publications/oip/oip-92-persepolis-fortification-tablets",
@@ -2244,7 +2244,7 @@
    "kind": "fact",
    "text": "A wool carpet made more than 2,200 years ago still has its red, yellow, and blue colors. It was buried in a tomb of the Pazyryk, a nomadic people of the mountains where Russia, Kazakhstan, and Mongolia now meet, and frozen ground kept it safe.",
    "topic": "art",
-   "note": "Sources differ on the date: PSI gives about 400 BC, Archaeology magazine says it was buried nearly 2,500 years ago, and a University of Washington page on the Hermitage collection lists it at 252-238 BC. The text and range cover all three. Who wove it is not settled: Archaeology says Pazyryk artisans or their trading partners, so the text says only whose tomb it was buried in. The first two pages call it the oldest known pile carpet. Tests suggest the wool was fermented before dyeing.",
+   "note": "Sources differ on the date: the Paul Scherrer Institute gives about 400 BC, Archaeology magazine says it was buried nearly 2,500 years ago, and a University of Washington page on the Hermitage collection lists it at 252-238 BC. Who wove it is not settled: Archaeology says Pazyryk artisans or their trading partners. The institute and the magazine both call it the oldest known pile carpet. Tests suggest the wool was fermented before dyeing.",
    "sources": [
     {
      "url": "https://archaeology.org/issues/july-august-2021/digs-discoveries/digs-russia-pazyryk-carpet/",
@@ -2292,10 +2292,9 @@
     "precision": "century"
    },
    "place": {
-    "name": "Altai Mountains",
+    "name": "Pazyryk tombs, Altai Mountains, Russia",
     "lat": 50.7464,
     "lon": 88.0725,
-    "note": "the tombs; the mountains are in Russia, Kazakhstan, and Mongolia",
     "known": "record",
     "source": "https://en.wikipedia.org/wiki/Pazyryk_burials"
    }
@@ -2304,7 +2303,7 @@
    "kind": "fact",
    "text": "In the 200s BC, Ashoka, a ruler in India, had messages to his people carved into rock. In one, he says he provided medical care for both people and animals, had healing plants grown where they were missing, and had wells dug and trees planted along the roads.",
    "topic": "history",
-   "note": "Major Rock Edict II. This is the king's own claim, so the text says 'he says'. The edict itself gives no carving year, only that Antiochus II (ruled 261-246 BC) was then king.",
+   "note": "This is Major Rock Edict II, and it is the king's own claim. The edict gives no year, but it names a Greek king, Antiochus, taken to be Antiochus II (ruled 261-246 BC). The translator's notes date one copy to 257 BC.",
    "sources": [
     {
      "url": "https://www.cs.colostate.edu/~malaiya/ashoka.html",
@@ -2360,7 +2359,7 @@
    "kind": "fact",
    "text": "In what is now Guatemala, a Maya painter wrote the day name 7 Deer on a plaster wall more than 2,200 years ago. It belongs to a 260-day calendar that Maya day keepers in Guatemala still use.",
    "topic": "history",
-   "note": "The fragments date to between 300 and 200 BC; the University of Texas rounds this to 300 BC. Both pages call it the earliest known Maya calendar record.",
+   "note": "The fragments date to between 300 and 200 BC; the University of Texas rounds this to 300 BC. The University of Texas and Live Science both call it the earliest known Maya calendar record.",
    "sources": [
     {
      "url": "https://news.utexas.edu/2022/12/07/oldest-evidence-of-maya-calendar-discovered-in-guatemala",
@@ -2414,7 +2413,7 @@
    "kind": "fact",
    "text": "More than 2,000 years ago, the people of Meroe, a kingdom on the Nile in what is now Sudan, began writing their language in signs of their own, based on Egyptian ones. In the early 1900s, a scholar named Francis Llewellyn Griffith worked out what sounds the signs stand for, but most of the words are still not understood.",
    "topic": "words and languages",
-   "note": "The Cambridge excerpt gives the 3rd century BC, and elsewhere seems to put the oldest examples in the 2nd century BC; Rilly (2016) says around the second half of the 3rd century BC. Writing lasted until about AD 420 or a little later. Rilly dates Griffith's work to 1907-1911 and wrote in 2016 that no more than about a hundred words could be translated with some certainty.",
+   "note": "A Cambridge book gives the 3rd century BC, and elsewhere seems to put the oldest examples in the 2nd century BC; the scholar Claude Rilly said in 2016 that it was around the second half of the 3rd century BC. Writing lasted until about AD 420 or a little later. Rilly dates Griffith's work to 1907-1911 and wrote in 2016 that no more than about a hundred words could be translated with some certainty.",
    "sources": [
     {
      "url": "https://assets.cambridge.org/97811070/08663/excerpt/9781107008663_excerpt.htm",
@@ -2530,7 +2529,7 @@
    "kind": "fact",
    "text": "About 2,000 years ago, Native American people of the Hopewell culture made ceremonial blades in Ohio from black volcanic glass. The glass came from the Yellowstone area, about 1,500 miles away.",
    "topic": "history",
-   "note": "The Park Service dates the culture's flowering in this region to AD 1 to 400, and says its people's own names for themselves are lost; Hopewell was a landowner's name. One Park Service page speaks of a wide trade network; the other says archaeologists believe the glass was carried directly to Ohio, by people who journeyed to the source or came from far away for ceremonies. The text does not say which. The blades were found at a ceremonial site with burial mounds, where fine objects were buried in ceremonies for the dead.",
+   "note": "The National Park Service dates the culture's flowering in this region to AD 1 to 400, and says its people's own names for themselves are lost; Hopewell was a landowner's name. One Park Service page speaks of a wide trade network; the other says archaeologists believe the glass was carried directly to Ohio, by people who journeyed to the source or came from far away for ceremonies. The blades were found at a ceremonial site with burial mounds, where fine objects were buried in ceremonies for the dead.",
    "sources": [
     {
      "url": "https://www.nps.gov/hocu/learn/historyculture/hopewell-mound-group.htm",
@@ -2574,18 +2573,18 @@
     "precision": "century"
    },
    "place": {
-    "name": "Chillicothe, Ohio",
-    "lat": 39.3394,
-    "lon": -82.995,
+    "name": "Hopewell Mound Group, near Chillicothe, Ohio",
+    "lat": 39.3606,
+    "lon": -83.0857,
     "known": "record",
-    "source": "https://en.wikipedia.org/wiki/Chillicothe,_Ohio"
+    "source": "https://www.nps.gov/hocu/planyourvisit/directions.htm"
    }
   },
   {
    "kind": "fact",
    "text": "About 1,700 years ago, many people in the city of Teotihuacan, in Mexico, lived in large apartment buildings shared by several households. Some researchers think groups of leaders ran the city together, while others think it had powerful kings.",
    "topic": "history",
-   "note": "The apartment buildings are settled; how the city was ruled is argued, mostly for its early years. The date is for the building of more than 2,000 apartment compounds: AD 250-350 in Latin American Antiquity, and beginning about AD 200 in PLOS ONE. For: No royal tomb has been found, even though archaeologists have looked for one. The city also lacks the royal portraits and carved records of ruling families found in other cities of the region. Against: Many scholars read the great early monuments as signs of powerful single leaders. Many archaeologists also read the Feathered Serpent Pyramid of about AD 200 as a sign of strong political power, and a standard measure used in building has been taken as a sign of a strong central authority. The authors of both pages favor shared rule, but report this view.",
+   "note": "The apartment buildings are settled; how the city was ruled is argued, mostly for its early years. The date is for the building of more than 2,000 apartment compounds: AD 250-350 in Latin American Antiquity, and beginning about AD 200 in PLOS ONE. For shared rule: No royal tomb has been found, even though archaeologists have looked for one. The city also lacks the royal portraits and carved records of ruling families found in other cities of the region. Against it: Many scholars read the great early monuments as signs of powerful single leaders. Many archaeologists also read the Feathered Serpent Pyramid of about AD 200 as a sign of strong political power, and a standard measure used in building has been taken as a sign of a strong central authority. The authors of both studies of shared rule favor it, but report this view.",
    "sources": [
     {
      "url": "https://resolve.cambridge.org/core/journals/latin-american-antiquity/article/labor-mobilization-and-cooperation-for-urban-construction-building-apartment-compounds-at-teotihuacan/14A335DBEA5A48798EB5510C51F5BA0C",
@@ -2645,7 +2644,7 @@
    "kind": "fact",
    "text": "People were living on Mwoakilloa, a small atoll in Micronesia, by about 1,600 years ago. They brought dogs with them, and rats came too.",
    "topic": "geography",
-   "note": "First radiocarbon dates from the atoll: occupation began between 1700 and 1560 years before 1950, which is about AD 250 to 390 (our sum). It says people moved both animals there; whether the rats were brought on purpose is not stated. Also called Mokil.",
+   "note": "First radiocarbon dates from the atoll: occupation began between 1700 and 1560 years before 1950, which is about AD 250 to 390. The study says people moved both animals there; whether the rats were brought on purpose is not stated. Also called Mokil.",
    "sources": [
     {
      "url": "https://www.cambridge.org/core/journals/radiocarbon/article/first-radiocarbon-chronology-for-mwoakilloa-mokil-atoll-eastern-caroline-islands-micronesia/A3EA5BE0F4845C34685456F7F91CC2B9",
@@ -2741,6 +2740,7 @@
     "name": "Sakai, Japan",
     "lat": 34.5733,
     "lon": 135.4831,
+    "note": "one of the places with these mounds",
     "known": "record",
     "source": "https://en.wikipedia.org/wiki/Sakai"
    }
@@ -2787,12 +2787,12 @@
     "precision": "century"
    },
    "place": {
-    "name": "Dunhuang, China",
-    "lat": 40.1411,
-    "lon": 94.6639,
+    "name": "Mogao Caves, near Dunhuang, China",
+    "lat": 40.0372,
+    "lon": 94.8042,
     "note": "where it was found",
     "known": "record",
-    "source": "https://en.wikipedia.org/wiki/Dunhuang"
+    "source": "https://en.wikipedia.org/wiki/Mogao_Caves"
    }
   },
   {
@@ -2863,7 +2863,7 @@
    "kind": "fact",
    "text": "The surgeon al-Zahrawi, who lived in Muslim Spain about 1,000 years ago, drew pictures of his surgical and dental tools so that his students could learn from them. He called those students his children, and his book on surgery was later translated into Latin and read across Europe.",
    "topic": "history",
-   "note": "The source dates the book to the late 10th century and says he died around 1013. It calls the book 'probably' the oldest known with such teaching pictures. History only, never advice.",
+   "note": "Sami Hamarneh of the Smithsonian Institution dates the book to the late 10th century and says he died around 1013. He calls the book 'probably' the oldest known with such teaching pictures. This is history, not medical advice.",
    "sources": [
     {
      "url": "https://www.gutenberg.org/cache/epub/26038/pg26038-images.html",
@@ -2913,7 +2913,7 @@
    "kind": "fact",
    "text": "About 1,000 years ago, a lady at the Japanese court wrote The Tale of Genji, a story 54 chapters long that people still read today. We know her as Murasaki Shikibu, but that is a nickname, because nobody today is sure of her real name.",
    "topic": "words and languages",
-   "note": "Early 11th century in Japan Search. Harvard Magazine says she was called to serve the empress about 1006 and last appears in a record from 1013. Many call it the world's first novel; that is argued.",
+   "note": "Early 11th century in Japan Search. Harvard Magazine says she was called to serve the empress about 1006 and last appears in a record from 1013.",
    "sources": [
     {
      "url": "https://jpsearch.go.jp/en/gallery/ndl-9bQzw1pGQ9a",
@@ -2967,7 +2967,7 @@
    "kind": "fact",
    "text": "In the 1040s in Song China, a man named Bi Sheng made a separate little clay stamp for each written character and baked them hard. He set them side by side in an iron box, held in place with wax, to print from them.",
    "topic": "inventions",
-   "note": "The museum gives 1041 to 1048 and takes the account from Shen Kuo's book. The page describes the sticky layer as a mix of resin, wax, and paper ash.",
+   "note": "The Asian Art Museum gives 1041 to 1048 and takes the account from Shen Kuo's book. It describes the sticky layer as a mix of resin, wax, and paper ash.",
    "sources": [
     {
      "url": "https://education.asianart.org/resources/the-invention-of-woodblock-printing-in-the-tang-and-song-dynasties/",
@@ -3017,7 +3017,7 @@
    "kind": "fact",
    "text": "Around 900 to 1,000 years ago, ancestral Puebloan people at Pueblo Bonito in Chaco Canyon, New Mexico, drank chocolate. Cacao trees do not grow there, so the beans must have come from far to the south, in Mexico or Central America.",
    "topic": "food",
-   "note": "Found as theobromine in pieces of probable cylinder jars, dated 1000 to 1125 by their decoration. The paper called this the first known use north of the Mexican border; later studies have looked elsewhere. Only three of five tested pieces showed it. The paper thinks the drink was part of ceremony.",
+   "note": "Found as theobromine in pieces of probable cylinder jars, dated 1000 to 1125 by their decoration. The 2009 paper called this the first known use north of the Mexican border, but a later study found signs of cacao in bowls from Alkali Ridge, Utah, that date back to about AD 780. At Chaco, only three of the five pieces tested showed it. The 2009 paper thinks the drink was part of ceremony.",
    "sources": [
     {
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2650116/",
@@ -3028,6 +3028,11 @@
      "url": "https://www.nps.gov/chcu/learn/historyculture/pre-columbian-chocolate-discovered-at-chaco.htm",
      "title": "Pre-Columbian Chocolate Discovered at Chaco",
      "publisher": "National Park Service"
+    },
+    {
+     "url": "https://nhmu.utah.edu/utah-chocolate-story",
+     "title": "Utah Chocolate Story",
+     "publisher": "Natural History Museum of Utah"
     }
    ],
    "status": "verified",
@@ -3119,9 +3124,9 @@
   },
   {
    "kind": "fact",
-   "text": "In 1206, the engineer al-Jazari, from what is now Turkey, finished a book that showed how to build his machines. One was a huge water clock shaped like an elephant, and every half hour a bird whistled and the driver struck the elephant's head.",
+   "text": "In 1206, the engineer al-Jazari, from what is now Türkiye, finished a book that showed how to build his machines. One was a huge water clock shaped like an elephant, and every half hour a bird whistled and the driver struck the elephant's head.",
    "topic": "inventions",
-   "note": "National Geographic gives his birthplace as Diyarbakir and 1206 for the book. The Met's page confirms that the clock acted every half hour.",
+   "note": "National Geographic gives his birthplace as Diyarbakir and 1206 for the book. The Metropolitan Museum of Art also says the clock acted every half hour.",
    "sources": [
     {
      "url": "https://www.nationalgeographic.com/history/history-magazine/article/ismail-al-jazari-muslim-inventor-called-father-robotics",
@@ -3163,9 +3168,10 @@
     "precision": "year"
    },
    "place": {
-    "name": "Diyarbakır, Turkey",
+    "name": "Diyarbakır, Türkiye",
     "lat": 37.91,
     "lon": 40.24,
+    "note": "where National Geographic says he was born",
     "known": "record",
     "source": "https://en.wikipedia.org/wiki/Diyarbakır"
    }
@@ -3233,7 +3239,7 @@
    "kind": "fact",
    "text": "A study of DNA found that Polynesian people and Native Americans met around the year 1200, long before Europeans crossed the Pacific. Some researchers think people also carried the sweet potato from South America to the islands, but others think it got there by itself, before any people did.",
    "topic": "food",
-   "note": "Two questions in one: the meeting (strong evidence, which the 2020 paper calls conclusive) and the sweet potato (argued). The year is the paper's for the meeting only. For: Plant DNA supports carrying from the Peru and Ecuador region, and Polynesian and Quechua names for the plant are alike. Against: A wider genetic study argues the plant was in Polynesia before humans, and that related plants also crossed long distances by themselves. Critics answer that this rests on old DNA from a single plant collected in 1769.",
+   "note": "There are two questions here: the meeting (strong evidence, which the 2020 paper calls conclusive) and the sweet potato (argued). The year comes from the 2020 paper and is for the meeting only. For people carrying the plant: Plant DNA supports carrying from the Peru and Ecuador region, and Polynesian and Quechua names for the plant are alike. Against it: A wider genetic study argues the plant was in Polynesia before humans, and that related plants also crossed long distances by themselves. Critics answer that this rests on old DNA from a single plant collected in 1769.",
    "sources": [
     {
      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8939867/",
@@ -3290,7 +3296,7 @@
    "kind": "fact",
    "text": "In 1414, envoys from Bengal gave the emperor of China a giraffe that had first been brought across the sea from East Africa. People at court linked it with the qilin, a lucky creature from Chinese legend, and the emperor had an artist paint its picture.",
    "topic": "animals",
-   "note": "The Ming court record says Bengal's envoy gave it on September 20, 1414. Smithsonian and John Jay instead tell of envoys from Malindi, now in Kenya, met in Bengal. John Jay has two giraffes reaching Beijing in 1415; Smithsonian has the second a year after the first, and puts the emperor's animal gardens in Nanjing. The city is not certain from these pages, so the place is only China. The historian Sally Church says the emperor probably did not believe it was a real qilin.",
+   "note": "The Ming court record says Bengal's envoy gave it on September 20, 1414. Smithsonian and John Jay instead tell of envoys from Malindi, now in Kenya, met in Bengal. John Jay has two giraffes reaching Beijing in 1415; Smithsonian has the second a year after the first, and puts the emperor's animal gardens in Nanjing. The city is not certain. The historian Sally Church says the emperor probably did not believe it was a real qilin.",
    "sources": [
     {
      "url": "https://epress.nus.edu.sg/msl/reign/yong-le/year-12-month-9-day-7",
@@ -3474,7 +3480,7 @@
    "kind": "fact",
    "text": "A turkey from the Americas amazed the court of the Mughal emperor Jahangir in India in 1612. He wrote that its head and neck kept changing color like a chameleon, and his artist Mansur painted its portrait, which still survives.",
    "topic": "art",
-   "note": "The museum dates the painting to about 1612 and the bird's arrival to 1612. The picture is signed by Mansur. The better known dodo painting linked to him is unsigned and its date is argued.",
+   "note": "The Victoria and Albert Museum dates the painting to about 1612 and the bird's arrival to 1612. The picture is signed by Mansur.",
    "sources": [
     {
      "url": "https://collections.vam.ac.uk/item/O17088/painting-mansur",
@@ -3526,7 +3532,7 @@
    "kind": "fact",
    "text": "After Europeans reached the Americas in 1492, disease and conquest killed most of the Indigenous people there. Some scientists think so many farms grew back into forest that the trees took in enough carbon dioxide to help make the early 1600s colder.",
    "topic": "science",
-   "note": "The deaths are settled; the effect on the climate is what is argued. Koch's team estimates about 90 percent of Indigenous people died over the next century. Koch himself puts most of the Little Ice Age down to volcanoes, the Sun, and related effects. For: A 2019 study estimated that plants grew back on about 56 million hectares of abandoned land in the Americas, taking in about 3.5 parts per million of carbon dioxide, out of a fall of 7 to 10. With changes elsewhere and knock-on effects added, it explains 47 to 67 percent of the fall. A 2024 ice core study found a slow fall from 1516 to 1670 that fits large changes in land use in the Americas. Against: A 2016 study of another gas in old air concluded that the cold itself, and not regrowing plants, was the main reason the land held more carbon. The 2024 study also says the sudden dip around 1610 in one widely used record may be an error, and is too fast for even the most extreme land-use change.",
+   "note": "The deaths are settled; the effect on the climate is what is argued. A 2019 study led by Alexander Koch estimates about 90 percent of Indigenous people died over the next century. Koch puts most of the Little Ice Age down to volcanoes, the Sun, and related effects. For: The same 2019 study estimated that plants grew back on about 56 million hectares of abandoned land in the Americas, taking in about 3.5 parts per million of carbon dioxide, out of a fall of 7 to 10. With changes elsewhere and knock-on effects added, the study says this explains 47 to 67 percent of the fall. A 2024 ice core study found a slow fall from 1516 to 1670 that fits large changes in land use in the Americas. Against: A 2016 study of another gas in old air concluded that the cold itself, and not regrowing plants, was the main reason the land held more carbon. The 2024 study also says the sudden dip around 1610 in one widely used record may be an error, and is too fast for even the most extreme land-use change.",
    "sources": [
     {
      "url": "https://eprints.whiterose.ac.uk/id/eprint/154711/",
@@ -3742,6 +3748,7 @@
     "name": "Sano, Japan",
     "lat": 36.3145,
     "lon": 139.5783,
+    "note": "where the 1683 tablet was given",
     "known": "record",
     "source": "https://en.wikipedia.org/wiki/Sano,_Tochigi"
    }
@@ -3816,7 +3823,7 @@
    "kind": "fact",
    "text": "In 1769, Tupaia, a priest and navigator from the island of Ra'iatea, worked with Captain Cook's crew on a chart of the Pacific that came to show 74 islands. Some researchers think its center stands for the noon sun, so that sailors could work out the direction from one island to another.",
    "topic": "geography",
-   "note": "Tupaia's own drawings are lost; copies survive, one in Joseph Banks's papers in London. The chart was changed again in New Zealand in early 1770. The noon sun reading is by Anja Schwarz and Lars Eckstein of the University of Potsdam. What is argued is how to read the chart, not that Tupaia made it. For: The Tahitian word for noon is written at the center of the chart. Eckstein and Schwarz found that directions measured from it match real ones closely: 335 to 338 degrees from the Marquesas to O'ahu, where a modern map gives 330. Against: The State Library of New South Wales describes the islands as spreading out from Tahiti as the central point, and quotes the Maori navigator Jack Thatcher, who said in 2021 that the map's code still lies with Tupaia.",
+   "note": "Tupaia's own drawings are lost; copies survive, one in Joseph Banks's papers in London. The chart was changed again in New Zealand in early 1770. The noon sun reading is by Anja Schwarz and Lars Eckstein of the University of Potsdam. What is argued is how to read the chart, not that Tupaia made it. For: The Tahitian word for noon is written at the center of the chart. Eckstein and Schwarz found that directions measured from it match real ones closely: 335 degrees on one copy and 338 on another from the Marquesas to O'ahu, where a modern map gives 330. Against: The State Library of New South Wales describes the islands as spreading out from Tahiti as the central point, and quotes the Maori navigator Jack Thatcher, who said in 2021 that the map's code still lies with Tupaia.",
    "sources": [
     {
      "url": "https://www.uni-potsdam.de/en/iaa-alc/tupaias-map",
